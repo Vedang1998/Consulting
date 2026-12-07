@@ -3,7 +3,7 @@
 // Deploy command: "npx wrangler deploy". See README, "Publish on Cloudflare".
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "dba-site", // CONFIRM: rename once the DBA is chosen (thread 03)
+  "name": "consulting", // must match the Worker that Workers Builds created on Nov 16, 2026, or builds fail
   "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
   "assets": {
