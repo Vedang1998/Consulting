@@ -1,4 +1,4 @@
-// [DBA name] site behavior (v5): the first-party visit counter and its opt-out, the phone menu, recordings that play
+// Little Oak Consulting site behavior (v5): the first-party visit counter and its opt-out, the phone menu, recordings that play
 // while on screen, scroll reveals, the guide filter, the ERP readiness check, the Shopify plan picker and the sync model.
 // Sends to /api/e on our own domain only. No third-party scripts, no IP logging, no contact details,
 // and nothing typed or picked on the page except which tool result was shown.

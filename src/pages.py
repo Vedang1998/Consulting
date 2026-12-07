@@ -278,7 +278,7 @@ def page_home():
   <p class="after-grid">{more_link("/faq", "More questions and answers")}</p>
 </div></section>"""
     return {"path": "/", "file": "index.html", "h": "Home",
-            "title": f"Shopify and Odoo consulting for product businesses | {NAME}",
+            "title": f"Shopify and Odoo consulting | {NAME}",
             "desc": ("Ecommerce and ERP consulting for US product businesses. Shopify store moves, Odoo back office "
                      "setups and the link between them, on prepaid hours."),
             "body": body, "schema": [faq_schema(faqs)]}
@@ -340,7 +340,7 @@ def page_services():
   <div><h2>Questions about scope and fees</h2>{qa_list(SERVICE_FAQS)}</div>
 </div></section>"""
     return {"path": "/services", "file": "services.html", "h": "Services",
-            "title": f"Shopify and Odoo services, packages and prepaid hours | {NAME}",
+            "title": f"Shopify and Odoo services | {NAME}",
             "desc": ("Shopify store moves, Odoo back office setups for 5 to 15 users, Shopify and Odoo "
                      "connections, systems roadmaps and prepaid support. Scope and timeline for each."),
             "body": body, "schema": [faq_schema(SERVICE_FAQS)], "band": "Talk through which service fits"}
@@ -597,7 +597,7 @@ def page_service(p):
   {f'<h3>Related guides</h3><!--reuse--><ul class="plain">{read_html}</ul><!--/reuse-->' if read_html else ''}</div>
 </div></section>"""
     return {"path": svc_href(slug), "file": f"services/{svc_href(slug).split('/')[-1]}.html", "h": p["name"],
-            "title": f"{p['name']}: {p['kind'].lower()} | {NAME}",
+            "title": f"{p['name']}: {p['kind'] if p['kind'].split()[0] in ('Odoo', 'Shopify') else p['kind'][0].lower() + p['kind'][1:]} | {NAME}",
             "desc": x.get("meta") or f"{x['h1']}. {p['name']}: {p['timeline']}, prepaid hours recommended after a free call.",
             "body": body, "schema": [faq_schema(faqs), service_schema(p, svc_href(slug)), crs],
             "band": f"Ask about a {p['name']}"}
@@ -861,7 +861,7 @@ def page_pricing():
   <p class="small">{e(C.SALES_TAX_LINE)}</p></div>
 </div></section>"""
     return {"path": "/pricing", "file": "pricing.html", "h": "Pricing",
-            "title": f"How pricing works for Shopify and Odoo projects | {NAME}",
+            "title": f"Pricing for Shopify and Odoo projects | {NAME}",
             "desc": ("Packages for a roadmap, a Shopify store move, an Odoo setup and a sync, sold as prepaid hours. What "
                      "moves the hours, and how you get a written quote after a free call."),
             "body": body, "schema": [faq_schema(PRICING_FAQS)]}

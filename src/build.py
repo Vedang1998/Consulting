@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the [DBA name] static site into dist/ (v5).
+"""Build the Little Oak Consulting static site into dist/ (v5).
 
 Python standard library only. Business facts come from config.py and industries.py; page copy lives in pages.py
 and pages_res.py; shared parts in kit.py; styles and behavior in site.css and site.js. This file is the engine:
@@ -47,7 +47,8 @@ FONT_FILES = [
     ("IBM Plex Sans", 500, "ibm-plex-sans-latin-500-normal.woff2"),
     ("IBM Plex Sans", 600, "ibm-plex-sans-latin-600-normal.woff2"),
 ]
-STATIC_FILES = ["og.png", "apple-touch-icon.png"]  # share image (1200x630) and phone home-screen icon
+STATIC_FILES = ["og.png", "apple-touch-icon.png", "favicon.svg", "favicon-32.png", "icon-512.png", "logo.svg",
+                "logo-reversed.svg"]  # share image, icons and the logo, copied unchanged from brand/logo (03 section 6)
 PRELOAD = ["archivo-latin-wght-normal.woff2", "ibm-plex-sans-latin-400-normal.woff2"]
 
 
@@ -152,7 +153,7 @@ def org_schema():
         "description": ("Ecommerce and ERP consulting for US product businesses: Shopify store moves, Odoo "
                         "back office setups, the connection between them, and support."),
         "founder": {"@type": "Person", "name": C.FOUNDER},
-        "logo": SITE + "/favicon.svg",
+        "logo": SITE + "/icon-512.png",
     }
     if C.EMAIL:
         data["email"] = C.EMAIL
@@ -167,14 +168,19 @@ NAV = [("/services", "Services"), ("/industries", "Industries"), ("/pricing", "P
        ("/resources", "Resources"), ("/about", "About")]
 
 
-def wordmark():
+def wordmark(dark=False):
+    """The approved logo (brand/logo, 03 section 6): logo-primary on paper, logo-reversed on navy. Files unchanged."""
+    src = "/logo-reversed.svg" if dark else "/logo.svg"
     return (f'<a class="brand" href="/" aria-label="{e(NAME)} home">'
-            f'<span class="mark" aria-hidden="true"></span><span>{e(NAME)}</span></a>')
+            f'<img class="logo" src="{src}" alt="{e(NAME)}" width="142" height="32"></a>')
 
 
 def layout(page, assets):
     path = page["path"]
     title = page["title"]
+    suffix = f" | {NAME}"
+    if len(title) > 66 and title.endswith(suffix):
+        title = title[:-len(suffix)]  # long guide titles drop the brand suffix; og:site_name still carries it
     if len(title) > 66:
         ERRORS.append(f"title over 66 characters on {path}: {title!r} ({len(title)})")
     desc = meta_desc(page["desc"])
@@ -197,7 +203,7 @@ def layout(page, assets):
     robots = '<meta name="robots" content="noindex">' if not page.get("index", True) else ""
     preview = ""
     if not RELEASE:
-        preview = ('<div class="preview-flag" role="note">Staging build. Contact details, name and '
+        preview = ('<div class="preview-flag" role="note">Staging build. Contact details and the '
                    'domain are not final.</div>')
     cf = ""
     if C.CF_WEB_ANALYTICS_TOKEN:
@@ -229,6 +235,7 @@ def layout(page, assets):
 <meta name="theme-color" content="#fbf7f0">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 {preload}
@@ -257,7 +264,7 @@ def layout(page, assets):
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand">{wordmark()}<p>{e(C.TAGLINE)}</p>{f'<p>{profiles}</p>' if profiles else ''}</div>
+      <div class="foot-brand">{wordmark(dark=True)}<p>{e(C.TAGLINE)}</p>{f'<p>{profiles}</p>' if profiles else ''}</div>
       <nav aria-label="Services" class="foot-links"><b>Services</b>{svc_links}
         <a href="{svc_href('support')}">{e(C.SUPPORT['name'])}</a></nav>
       <nav aria-label="Industries" class="foot-links"><b>Industries</b>{ind_links}</nav>
@@ -383,7 +390,6 @@ REDIRECTS = [
     "/faq/* /faq 301",
 ]
 
-FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2447d8"/><rect x="6" y="20" width="20" height="6" rx="2" fill="#ffc53d"/></svg>"""  # matches the header .mark (03 v3)
 
 
 def write_site_files(indexable):
@@ -450,11 +456,11 @@ def write_site_files(indexable):
         ERRORS.append("INDEXNOW_KEY must be 8 to 128 letters, digits or dashes")
     else:
         (DIST / f"{key}.txt").write_text(key)
-    (DIST / "favicon.svg").write_text(FAVICON)
     (DIST / "site.webmanifest").write_text(json.dumps({
         "name": NAME, "short_name": NAME, "start_url": "/", "display": "browser",
-        "background_color": "#fbf7f0", "theme_color": "#fbf7f0",
-        "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, indent=1))
+        "background_color": "#ffffff", "theme_color": "#ffffff",
+        "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"},
+                  {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, indent=1))
 
 
 # ---------------------------------------------------------------------------

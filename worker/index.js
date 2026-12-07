@@ -1,4 +1,4 @@
-// First-party visit counter for the [DBA name] site, the question form, and byte-range video delivery.
+// First-party visit counter for the Little Oak Consulting site, the question form, and byte-range video delivery.
 // Runs only for /api/* and /media/* (wrangler.jsonc run_worker_first). Everything else is a static asset.
 // Writes one row per event to Workers Analytics Engine (binding EVENTS).
 // The counter stores no IP address, no name, no email, nothing typed into the page.

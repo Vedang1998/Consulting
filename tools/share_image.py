@@ -24,8 +24,8 @@ html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 html, body {{ margin: 0; }}
 body {{ width: 1200px; height: 630px; position: relative; overflow: hidden; background: #0e1a2e; color: #fff;
   background-image: radial-gradient(#22324f 1.4px, transparent 1.6px); background-size: 26px 26px; background-position: 13px 13px; }}
-.copy {{ position: absolute; left: 72px; top: 96px; width: 640px; }}
-.kicker {{ font: 600 22px/1 Plex; color: #aeb9cc; margin: 0 0 26px; }}
+.copy {{ position: absolute; left: 72px; top: 84px; width: 640px; }}
+.logo {{ display: block; height: 44px; margin: 0 0 34px; }}
 h1 {{ font: 820 64px/1.04 Archivo; letter-spacing: -.035em; margin: 0 0 30px; }}
 mark {{ color: inherit; background: linear-gradient(transparent 84%, #ffc53d 84%, #ffc53d 100%); }}
 p {{ font: 500 25px/1.4 Plex; color: #c9d2e1; margin: 0; max-width: 560px; }}
@@ -43,9 +43,9 @@ b {{ font: 600 21px/1.25 Plex; }}
 </style></head><body>
 <svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="21" fill="none" stroke="#ffc53d" stroke-width="8"/></svg>
 <div class="copy">
-  <p class="kicker">Ecommerce and ERP consulting</p>
+  <img class="logo" src="{SRC}/logo-reversed.svg" alt="Little Oak Consulting">
   <h1>Shopify and Odoo consulting for <mark>retailers and wholesalers</mark></h1>
-  <p>A fixed fee and a written scope, quoted after a free call.</p>
+  <p>Prepaid hours and a written scope, recommended after a free call.</p>
 </div>
 <ol>{steps}</ol>
 <svg class="dots" viewBox="0 0 64 64">{dots}</svg>

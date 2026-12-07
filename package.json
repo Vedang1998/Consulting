@@ -1,7 +1,7 @@
 {
   "name": "dba-site",
   "private": true,
-  "description": "Static site for [DBA name]. The build is Python standard library only; Node is used only to pin Wrangler for Cloudflare Workers Builds.",
+  "description": "Static site for Little Oak Consulting. The build is Python standard library only; Node is used only to pin Wrangler for Cloudflare Workers Builds.",
   "scripts": {
     "build": "python3 src/build.py --release",
     "staging": "python3 src/build.py",

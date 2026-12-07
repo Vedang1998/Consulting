@@ -1,6 +1,6 @@
-# [DBA name] website
+# Little Oak Consulting website
 
-Static site for [DBA name] (IVYY LLC), a remote Shopify and Odoo consultancy. Python standard library
+Static site for Little Oak Consulting (IVYY LLC), a remote Shopify and Odoo consultancy. Python standard library
 only, no frameworks. Hosted on Cloudflare Workers with Static Assets, built and deployed by Cloudflare
 Workers Builds from this repository.
 
@@ -52,7 +52,7 @@ headers, long-cache headers on `/assets/` and `/fonts/`, and the `/api/e` counte
    - Build command: `npm run staging` for a first look, `npm run build` for launch
    - Deploy command: `npx wrangler deploy`
    - Root directory: `/`, production branch: `main`
-4. Save and deploy. The site appears at `dba-site.<your-subdomain>.workers.dev`. Staging builds tell
+4. Save and deploy. The site appears at `consulting.<your-subdomain>.workers.dev` (the `name` in wrangler.jsonc must match the Worker). Staging builds tell
    search engines not to index them.
 5. Before launch, set the real values in `src/config.py` (see "Launch blockers"), then change the build
    command to `npm run build`.
