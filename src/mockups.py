@@ -1,4 +1,4 @@
-"""Icons and sample documents for the [DBA name] site.
+"""Icons and sample documents for the Little Oak Consulting site.
 
 The sample documents are drawn in HTML by us with sample data and carry a visible "Sample" label.
 None is a client document. Real screens and recordings live in src/media and are listed in config.

@@ -1,6 +1,6 @@
-# [DBA name] website
+# Little Oak Consulting website
 
-Static site for [DBA name] (IVYY LLC), a remote Shopify and Odoo consultancy. Python standard library
+Static site for Little Oak Consulting (IVYY LLC), a remote Shopify and Odoo consultancy. Python standard library
 only, no frameworks. Hosted on Cloudflare Workers with Static Assets, built and deployed by Cloudflare
 Workers Builds from this repository.
 

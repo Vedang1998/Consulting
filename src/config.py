@@ -1,4 +1,4 @@
-"""Business facts for the [DBA name] website.
+"""Business facts for the Little Oak Consulting website.
 
 Every fact the site shows lives here once. Pages read from this file, so a
 price, promise or contact detail is changed in one place and every page agrees.
@@ -15,9 +15,9 @@ Rules (from the project instructions and R0 section 7):
 # Business identity
 # ---------------------------------------------------------------------------
 
-BUSINESS_NAME = "[DBA name]"  # CONFIRM: set by thread 03 once the DBA is chosen and filed
+BUSINESS_NAME = "Little Oak Consulting"  # Vee approved Dec 7, 2026 (thread 03). Logo sets it lowercase; text never does.
 LEGAL_NAME = "IVYY LLC"
-LEGAL_LINE = "IVYY LLC, doing business as [DBA name]"  # CONFIRM: update with the filed DBA
+LEGAL_LINE = "IVYY LLC, doing business as Little Oak Consulting"  # CONFIRM: NY assumed name certificate not filed yet (thread 03)
 DOMAIN = ""  # CONFIRM: bare domain, e.g. "example.com" (thread 03). No "Shopify" or "Odoo" in it.
 STATE = "New York"  # where the business is run from; no street address anywhere on the site
 TIMEZONE_LABEL = "US Eastern"
