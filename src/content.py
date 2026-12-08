@@ -32,7 +32,7 @@ FAQ_SHOPIFY = [
     ("Do my customers keep their accounts when I move to Shopify?",
      "Their names, addresses and past orders can come with them. Passwords can't, because no platform hands over "
      "stored passwords. Shopify's newer customer accounts sign people in with a one-time code sent by email, so "
-     "most customers have nothing to reset. On classic accounts, customers set a new password, and we help you "
+     "most customers have nothing to reset. On classic accounts, customers set a new password, and I help you "
      "write the email that explains why.",
      "/services/store-move", "How a store move works"),
     ("What does Shopify POS need at the counter?",
@@ -87,20 +87,20 @@ FAQ_SHOPIFY = [
      "from your old sitemap and analytics, imported into Shopify, and the top pages are tested again after launch.",
      "/guides", "More guides"),
     ("Can you design a custom theme?",
-     "No. We set up an existing theme with your logo, colors, fonts and photos, which suits most stores that sell a "
-     "catalog. For a design that doesn't exist yet, hire a Shopify theme designer or developer. We can work next to "
+     "No. I set up an existing theme with your logo, colors, fonts and photos, which suits most stores that sell a "
+     "catalog. For a design that doesn't exist yet, hire a Shopify theme designer or developer. I can work next to "
      "them, so products, settings and checkout are ready when the design is.",
      "/services/store-move", "What's in a Store Move"),
     ("Does Shopify work out sales tax for me?",
      "Shopify calculates sales tax at checkout on every plan, based on the places you tell it you're registered. It "
-     "doesn't decide where you must register, file or pay, which depends on your sales in each state. We enter the "
+     "doesn't decide where you must register, file or pay, which depends on your sales in each state. I enter the "
      "settings, and your accountant confirms the settings.",
      "/shopify", "Shopify setup"),
     ("Who owns the store after you set it up?",
      "You do, from the first day. The store is opened in your name, or handed to you through Shopify's ownership "
-     "transfer, and the plan bills your card. We work from a staff account and remove it at handover, confirmed in "
+     "transfer, and the plan bills your card. I work from a staff account and remove it at handover, confirmed in "
      "writing. Apps you install bill you directly too.",
-     "/faq/working-with-us", "How we work with you"),
+     "/faq/working-with-us", "How I work with you"),
 ]
 
 FAQ_ODOO = [
@@ -113,7 +113,7 @@ FAQ_ODOO = [
     ("Odoo Online, Odoo.sh or our own server: which one?",
      "Odoo Online is hosted by Odoo and needs the least upkeep, but it can't run modules from outside developers. "
      "Odoo.sh is also run by Odoo, is built for databases with extra modules, and bills hosting on top of your plan. "
-     "Your own server gives full control and full responsibility. We work on Odoo Online and Odoo.sh, not on "
+     "Your own server gives full control and full responsibility. I work on Odoo Online and Odoo.sh, not on "
      "self-hosted setups.",
      "/guides/odoo-online-vs-odoo-sh", "Odoo Online or Odoo.sh"),
     ("Standard or Custom plan, and why does it matter for a connector?",
@@ -156,7 +156,7 @@ FAQ_ODOO = [
     ("What does Odoo cost per user?",
      "On Odoo's US pricing page (checked Nov 16, 2026), Standard is $24.90 per user per month, paid yearly, for the "
      "first 12 months, then $31.10. Custom is $49.00, then $61.00. Paying monthly costs more. Odoo Online hosting is "
-     "included, Odoo.sh hosting is billed separately, and you pay Odoo directly, never through us.",
+     "included, Odoo.sh hosting is billed separately, and you pay Odoo directly, never through me.",
      "/guides/odoo-online-vs-odoo-sh", "Costs for 10 users"),
     ("How do we upgrade from Odoo 19 to 20?",
      "Odoo's upgrade service converts the database, but the checking is yours. Upgrade a test copy first, then check "
@@ -166,7 +166,7 @@ FAQ_ODOO = [
     ("Can Odoo handle US sales tax?",
      "Yes. Odoo's US setup connects to Avalara's AvaTax for rates by address, and Odoo 20 adds an Avalara Included "
      "option aimed at smaller businesses, plus a redesigned US sales tax report. Which states you collect in, and how "
-     "you file, is your accountant's call. We set up what they confirm.",
+     "you file, is your accountant's call. I set up what they confirm.",
      "", ""),
     ("What is a staging database, and why do we need one?",
      "It's a copy of your Odoo database used for building and testing. Settings, imports and connector rules go "
@@ -192,25 +192,25 @@ FAQ_US = [
      "yours to keep.",
      "/about", "About {NAME}"),
     ("Do you work with businesses outside the US?",
-     "Not at the moment. We work with businesses based in the US, in US Eastern business hours, with US sales tax, "
+     "Not at the moment. I work with businesses based in the US, in US Eastern business hours, with US sales tax, "
      "payments and shipping in mind. If you're outside the US, a Shopify or Odoo specialist in your own country will "
-     "know your tax rules and local payment providers better than we would.",
+     "know your tax rules and local payment providers better than I would.",
      "", ""),
     ("Is the first call free?",
-     "It is. The scoping call takes 30 minutes and costs nothing. We ask how you sell, how stock and purchasing work "
-     "and how the books are kept, and you get a plain answer on whether one of our services fits. If it does, a "
+     "It is. The scoping call takes 30 minutes and costs nothing. I ask how you sell, how stock and purchasing work "
+     "and how the books are kept, and you get a plain answer on whether one of my services fits. If it does, a "
      "written proposal follows within 3 business days.",
      "/book", "Book a scoping call"),
     ("Do you earn commission from Shopify, Odoo or app vendors?",
-     "We may. Shopify, Odoo and some app vendors pay referral commissions when a client buys a plan or app we "
+     "I may. Shopify, Odoo and some app vendors pay referral commissions when a client buys a plan or app I "
      "recommend. It doesn't change the price you pay, and any commission tied to your project is listed in your "
-     "proposal. The recommendation comes first, including when it pays us nothing.",
-     "/pricing", "How our fees work"),
+     "proposal. The recommendation comes first, including when it pays me nothing.",
+     "/pricing", "How my fees work"),
     ("Who owns the accounts and passwords?",
-     "You do. Shopify, Odoo, app and domain accounts are opened in your name and billed to your card. We get our own "
-     "staff or user login, never yours, and we don't keep your passwords. At handover our access is removed, and we "
+     "You do. Shopify, Odoo, app and domain accounts are opened in your name and billed to your card. I get my own "
+     "staff or user login, never yours, and I don't keep your passwords. At handover my access is removed, and I "
      "confirm that in writing.",
-     "/privacy", "How we handle data"),
+     "/privacy", "How I handle data"),
     ("What happens after launch?",
      "Every project includes time after go-live: two weeks of launch support after a Store Move, four weeks of fixes "
      "after a Back Office Launch, and two weeks of monitoring after a Sync. After that, a Support block covers "
@@ -227,11 +227,11 @@ FAQ_US = [
      "at the start keeps its estimate.",
      "/pricing", "Pricing and payment terms"),
     ("Will you sign our NDA?",
-     "Yes. Send it before the first detailed call and we'll review and sign it, or we can send our own mutual NDA. "
+     "Yes. Send it before the first detailed call and I'll review and sign it, or I can send my own mutual NDA. "
      "Either way, client names, data and screenshots aren't shared without written permission.",
      "", ""),
     ("Do you write custom code?",
-     "No. Our packages use standard Shopify and Odoo features, plus connectors and apps from their vendors. That keeps "
+     "No. My packages use standard Shopify and Odoo features, plus connectors and apps from their vendors. That keeps "
      "upgrades simpler, since there's no custom code to rewrite at each new Odoo version. If your process truly needs "
      "a custom module, the Systems Roadmap says so, and scopes it so a developer can quote it.",
      "/services/systems-roadmap", "What a Systems Roadmap covers"),
@@ -245,8 +245,8 @@ FAQ_PAGES = [
     ("odoo", "Odoo", "odoo", "Odoo questions",
      "Editions, hosting, plans, Odoo 20, QuickBooks and taking over a stalled setup.",
      FAQ_ODOO),
-    ("working-with-us", "Working with us", "both", "Questions about working with us",
-     "Who does the work, when we reply, what you own and what happens after launch.",
+    ("working-with-us", "Working with me", "both", "Questions about working with me",
+     "Who does the work, when I reply, what you own and what happens after launch.",
      FAQ_US),
 ]
 
@@ -276,7 +276,7 @@ Odoo Online is Odoo's own cloud hosting, and Odoo's hosting documentation says i
 
 Odoo's own Shopify Connector sits under the same rule. Its setup page says the integration "only works with Odoo-SH" and needs Odoo 19.0 or 20.0. Two of the larger outside vendors say the same about theirs: VentorTech's listing says Odoo Online is not supported, and TeqStars' says its module is not compatible with it.
 
-Don't trust the Availability box on Apps store listings. When we checked on Nov 11, 2026, it showed Online, Odoo.sh and On Premise on every Shopify connector we opened, including the ones whose own text rules Online out.
+Don't trust the Availability box on Apps store listings. When I checked on Nov 11, 2026, it showed Online, Odoo.sh and On Premise on every Shopify connector I opened, including the ones whose own text rules Online out.
 
 ## The connectors we checked
 
@@ -376,7 +376,7 @@ If you take a handful of orders a day, keep stock in Shopify and use Odoo mainly
 
 - Odoo Online: Odoo hosts your database on its own servers. Hosting and up to 100 GB of storage are part of the plan price, and it runs Odoo's standard apps on either the Standard or the Custom plan.
 - Odoo.sh: also run by Odoo, but built for databases with custom or third-party modules. Your modules live in a GitHub repository, with staging and development branches to test changes before they reach the live database. It needs the Custom plan, and hosting is billed separately.
-- Your own server: Odoo on hardware or a cloud account you run yourself. We don't work on self-hosted setups, so this guide leaves it aside.
+- Your own server: Odoo on hardware or a cloud account you run yourself. I don't work on self-hosted setups, so this guide leaves it aside.
 
 ## What forces the move
 
@@ -481,7 +481,7 @@ Closed invoices, paid bills, old bank transactions and past years' reports. Keep
 
 ## When bringing the history over is worth it
 
-Some businesses do need their history in Odoo. A lender or auditor may want several years in one system, sales reports by customer may need to reach back years, or QuickBooks access may be ending. Then history is worth moving, scoped on its own with its own hour estimate. A Back Office Launch covers the opening data above; full history is one of our larger Odoo projects, quoted after a Systems Roadmap.
+Some businesses do need their history in Odoo. A lender or auditor may want several years in one system, sales reports by customer may need to reach back years, or QuickBooks access may be ending. Then history is worth moving, scoped on its own with its own hour estimate. A Back Office Launch covers the opening data above; full history is one of my larger Odoo projects, quoted after a Systems Roadmap.
 """,
         "faqs": [
             ("Can Odoo import QuickBooks files directly?",
@@ -493,8 +493,8 @@ Some businesses do need their history in Odoo. A lender or auditor may want seve
              "trust matters more than a perfect product list. If a full count isn't possible, count your top sellers "
              "and highest-value items."),
             ("Who decides the opening balances?",
-             "Your accountant. We load the trial balance they sign off at the cutover date and check that Odoo's "
-             "opening numbers match it. We don't make accounting or tax decisions."),
+             "Your accountant. I load the trial balance they sign off at the cutover date and check that Odoo's "
+             "opening numbers match it. I don't make accounting or tax decisions."),
         ],
         "sources": [
             ("Odoo 20 documentation: Accounting, get started",
@@ -678,7 +678,7 @@ Some changes are easier to make with the ERP already in place. Opening a warehou
 
 Stock changes in both places. Online orders and Shopify POS sales happen in Shopify. Vendor receipts, counts and transfers usually happen in Odoo. If both systems are allowed to set the number, they'll overwrite each other.
 
-The rule we use: once a connector is live, Odoo holds the real on-hand count, and Shopify shows what's available to sell. Receive stock and do counts in Odoo only. If staff fix a number in Shopify directly, the next sync can put Odoo's number back.
+The rule I use: once a connector is live, Odoo holds the real on-hand count, and Shopify shows what's available to sell. Receive stock and do counts in Odoo only. If staff fix a number in Shopify directly, the next sync can put Odoo's number back.
 
 ## What moves which way with Odoo's connector
 
@@ -1009,7 +1009,7 @@ More than 10 selling locations, more than 15 staff accounts, or more than 3 B2B 
         "notes": ["The 'Can we change plans later' answer says a plan change keeps data. That's Shopify's normal "
                   "behavior but was not read on a Shopify page on Nov 11; re-check on help.shopify.com before "
                   "approving.",
-                  "Break-even figures are our own arithmetic from the checked rates."],
+                  "Break-even figures are my own arithmetic from the checked rates."],
     },
     {
         "slug": "odoo-implementation-timeline",
@@ -1094,7 +1094,7 @@ If 6 weeks is more than you can spare, start smaller. Sales, inventory and purch
         "services": ["odoo-launch"],
         "related": ["stalled-odoo-project", "quickbooks-to-odoo-data", "odoo-standard-vs-custom-plan", "odoo-online-vs-odoo-sh"],
         "notes": ["The 6 to 12 weeks matches the Back Office Launch timeline in config.py. The stage lengths and the "
-                  "sample plan are our own planning, not a track record."],
+                  "sample plan are my own planning, not a track record."],
     },    {
         "slug": "shopify-odoo-project-cost",
         "platform": "both",
@@ -1105,7 +1105,7 @@ If 6 weeks is more than you can spare, start smaller. Sales, inventory and purch
                  "Odoo's own price list, and what makes a project bigger. Vendor prices dated."),
         "checked": "2026-11-16",
         "short": ("Budget in two parts. Software is a yearly bill: for a 10-person business on Shopify Grow and Odoo "
-                  "Custom with a connector, our worked example lands near $7,100 to $8,300 in year one. Setup help is "
+                  "Custom with a connector, my worked example lands near $7,100 to $8,300 in year one. Setup help is "
                   "a one-time cost that depends on your data, locations and apps, and it is usually the bigger number."),
         "body": """
 ## The two bills
@@ -1167,7 +1167,7 @@ You may not need both systems yet. A store with one or two locations, finished g
         "faqs": [
             ("Why don't you publish a price for your own work?",
              "Because two stores on the same plan can need very different amounts of work. Product count, history, "
-             "locations and apps move the number several times over. After a free call we recommend a block of "
+             "locations and apps move the number several times over. After a free call I recommend a block of "
              "prepaid hours in writing, with the scope and an hour estimate, before anything starts."),
             ("Can we start smaller and add Odoo later?",
              "Yes. Many stores start with Shopify and an accounting app, then add Odoo when purchasing, wholesale or "
@@ -1175,7 +1175,7 @@ You may not need both systems yet. A store with one or two locations, finished g
              "and cheaper."),
             ("Do we pay for the software through you?",
              "No. Shopify, Odoo and any connector vendor bill you directly, at their published prices, in your name. "
-             "Our fee covers the work only, and every software line is listed in the proposal so you see the "
+             "My fee covers the work only, and every software line is listed in the proposal so you see the "
              "whole cost."),
         ],
         "sources": [
@@ -1419,7 +1419,7 @@ Starting fresh tends to win when the database is several versions old, when beha
              "Usually, if you have the source code and admin access. Standard Odoo apps don't depend on who set them "
              "up. Custom modules without code are the main exception, because they can't be fixed or upgraded."),
             ("How long does a review of a stalled project take?",
-             "We do it as a Systems Roadmap, which typically takes 2–3 weeks. Most of that depends on how quickly "
+             "I do it as a Systems Roadmap, which typically takes 2–3 weeks. Most of that depends on how quickly "
              "access is handed over and how much custom code there is to read."),
         ],
         "sources": [],
@@ -1490,7 +1490,7 @@ If you only need one side, hire for that side. A store moving platforms with no 
         "sources": [("Odoo Success Packs", "https://www.odoo.com/pricing-packs", "2026-11-06")],
         "services": ["systems-roadmap", "connection"],
         "related": ["shopify-vs-woocommerce-with-a-back-office", "shopify-odoo-project-cost", "stalled-odoo-project", "odoo-implementation-timeline"],
-        "notes": ["No named agencies, partners or freelancers, per the competitor rule. The table is our summary of "
+        "notes": ["No named agencies, partners or freelancers, per the competitor rule. The table is my summary of "
                   "typical scopes, not a survey."],
     },
     {

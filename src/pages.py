@@ -10,7 +10,7 @@ import industries as I
 from kit import (C, M, NAME, NOTES, ORDER, PKG, SVC_COLOR, SVC_SPOT, clip, crumbs, e,  # noqa: F401
                  faq_schema, facts, icon, ind_tile, more_link, price, primary_cta, qa_list,
                  ask_form, ask_href, ASK_ON, RELEASE, deco_cluster, deco_pair, gap_art, hero_art, hl, sec_head, secondary_contacts, service_schema, spot, stack, svc_href, svc_name, svc_price,
-                 svc_stack, svc_time, ticks)
+                 svc_stack, svc_time, ticks, cta_note)
 import content as R
 
 GUIDE_BY = {g["slug"]: g for g in R.GUIDES}
@@ -23,34 +23,34 @@ GUIDE_BY = {g["slug"]: g for g in R.GUIDES}
 HOME_FAQS = [
     ("How much does a Shopify and Odoo project cost?",
      lambda: ("Two parts. Software is billed by Shopify, Odoo and any app or connector vendor at their published "
-              "prices, and our guides list those with the date we checked them. Our work is sold as a block of prepaid "
+              "prices, and my guides list those with the date I checked them. My work is sold as a block of prepaid "
               "hours, and the estimate depends on your product count, locations, how much history moves and which "
-              f"connector fits. We recommend a block in writing {C.PROMISES['proposal_after_call']}, after a free {C.PROMISES['call_length']} call.")),
+              f"connector fits. I recommend a block in writing {C.PROMISES['proposal_after_call']}, after a free {C.PROMISES['call_length']} call.")),
     ("How long does a project take?",
      lambda: ("A Systems Roadmap takes 2 to 3 weeks. A Store Move takes 3 to 8 weeks, a Store to Back Office "
               "Sync 3 to 6 weeks and a Back Office Launch 6 to 12 weeks. Go-live dates are planned around "
               "your peak season.")),
     ("Do we have to use Odoo?",
-     lambda: ("No. Plenty of businesses run well on Shopify and a bookkeeping app, and we will tell you if that is "
-              "you. When a back office is needed, we set up Odoo, because it covers stock, purchasing, sales and "
+     lambda: ("No. Plenty of businesses run well on Shopify and a bookkeeping app, and I will tell you if that is "
+              "you. When a back office is needed, I set up Odoo, because it covers stock, purchasing, sales and "
               "accounting in one system at a price a 5 to 50 person business can carry.")),
     ("Who owns the accounts and the data?",
      lambda: ("You do. Your Shopify store, Odoo database and app accounts stay in your name and on your "
-              "billing. We work through named staff or collaborator accounts, and we remove our access at "
+              "billing. I work through named staff or collaborator accounts, and I remove my access at "
               "project close and confirm it in writing.")),
     ("What happens on the scoping call?",
-     lambda: (f"It is a {C.PROMISES['call_length']} video call at no charge. We go through what you sell, "
+     lambda: (f"It is a {C.PROMISES['call_length']} video call at no charge. I go through what you sell, "
               f"your channels, your current systems and your timeline. You get a proposal or a Roadmap quote "
-              f"{C.PROMISES['proposal_after_call']}. If we are not the right fit, we say so on the call.")),
+              f"{C.PROMISES['proposal_after_call']}. If I am not the right fit, I say so on the call.")),
 ]
 
 SERVICE_FAQS = [
     ("Who pays for Shopify, Odoo and connector licenses?",
      "You do, directly to each vendor. Plans, apps, connector licenses and hosting are billed to your "
-     "own accounts and listed in your proposal as separate from our fee."),
+     "own accounts and listed in your proposal as separate from my fee."),
     ("Why prepaid hours?",
      "You pay only for time worked, logged in 15-minute steps, and you see hours used and left every week. "
-     "Bigger blocks cost less per hour. If you ask for something outside the agreed scope, we send a written "
+     "Bigger blocks cost less per hour. If you ask for something outside the agreed scope, I send a written "
      "change order with the extra hours before doing it."),
     ("Do you work with Odoo Online, Odoo.sh or on-premise Odoo?",
      "Odoo Online and Odoo.sh. Third-party connector modules can't be installed on Odoo Online, and "
@@ -87,14 +87,14 @@ SVC_EXTRA = {
                   "A redirect from every old URL, tested before the domain moves",
                   "A recorded training session and a short admin guide for your team"],
         "faqs": [("Will our customers get emails during the import?",
-                  "No. Customer and order imports run with notifications off, and we test with internal orders "
+                  "No. Customer and order imports run with notifications off, and I test with internal orders "
                   "before launch."),
                  ("What happens to our search rankings?",
                   "Every old URL gets a 301 redirect to its new page, tested before the domain moves. That keeps "
                   "links and bookmarks working and tells search engines where each page went."),
                  ("Do customers keep their accounts after a move?",
                   "Their names, addresses and order history come over. Passwords can't be moved between platforms, "
-                  "so customers set a new one. We write the invite email with you, so customers know why.")],
+                  "so customers set a new one. I write the invite email with you, so customers know why.")],
     },
     "odoo-launch": {
         "h1": "A back office for stock, purchasing, sales and accounting, set up for a team of 5 to 15",
@@ -110,10 +110,10 @@ SVC_EXTRA = {
                   "Odoo Online or Odoo.sh. The roadmap or scoping call picks the one that fits your apps and any "
                   "connector you need, before you buy a plan."),
                  ("Can we keep QuickBooks for a while?",
-                  "Yes. You can keep QuickBooks open for lookups after go-live. We move products, customers, "
+                  "Yes. You can keep QuickBooks open for lookups after go-live. I move products, customers, "
                   "vendors, opening stock, open invoices and opening balances. Full history stays in QuickBooks."),
                  ("Do you give accounting or tax advice?",
-                  "No. Tax and accounting settings follow written instructions from your accountant, and we set "
+                  "No. Tax and accounting settings follow written instructions from your accountant, and I set "
                   "them up exactly as written.")],
     },
     "connection": {
@@ -130,11 +130,11 @@ SVC_EXTRA = {
                   "options with license cost and limits."),
                  ("Who pays for the connector?",
                   "You buy the license directly from the vendor, in your name. It is listed in your proposal "
-                  "separately from our fee.")],
+                  "separately from my fee.")],
     },
 }
 
-PROBLEMS = [  # home: the four problems we're asked to fix, each tied to the service that fixes it
+PROBLEMS = [  # home: four common problems, each tied to the service that fixes it
     ("connection", "The website, the shelf and the books disagree",
      "Orders are copied between systems by hand, stock counts drift apart and refunds miss the books."),
     ("odoo-launch", "Stock and purchasing live in spreadsheets",
@@ -144,6 +144,14 @@ PROBLEMS = [  # home: the four problems we're asked to fix, each tied to the ser
     ("systems-roadmap", "Something has to change, but it isn't clear what",
      "Which systems, which connector, which plan and in what order, settled before money goes on software."),
 ]
+
+
+def blocks_table(caption="The four block sizes"):
+    """Block sizes, how long the hours last and how payment is split. Never amounts or rates."""
+    rows = "".join(f"<tr><th scope=\"row\">{e(h)}</th><td>{e(v)}</td><td>{e(p)}</td></tr>" for h, v, p in C.BLOCKS)
+    return (f'<div class="tbl blocks-tbl"><table class="gtable"><caption class="vh">{e(caption)}</caption>'
+            f'<thead><tr><th scope="col">Block</th><th scope="col">Use within</th><th scope="col">Payment</th></tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>')
 
 
 def svc_mini(slug, i=0):
@@ -175,7 +183,7 @@ def page_home():
                                             "order is placed."),
            ("ERP resellers", "back-office", "Sell the licenses and set up the warehouse and accounting. Their work starts "
                                             "once an order reaches them."),
-           ("Where we work", "sync", "Both sides and the link between them: what each system owns, how orders, stock, "
+           ("Where I work", "sync", "Both sides and the link between them: what each system owns, how orders, stock, "
                                      "refunds and payouts move, and how your team runs it each day.")]
     gap_html = "".join(f'<div class="gap-col{" us" if n == 2 else ""}"><span class="ic-block">{spot(ic)}</span>'
                        f'<h3>{e(h)}</h3><p>{e(t)}</p></div>' for n, (h, ic, t) in enumerate(gap))
@@ -195,7 +203,7 @@ def page_home():
              ("server", "Build in staging", "Set up and loaded in a copy first, then tested by your team against "
               "written cases."),
              ("package-check", "Go-live and handover", "A planned date outside your peak season, fixes after launch, "
-              "and our access removed in writing.")]
+              "and my access removed in writing.")]
     step_html = "".join(f'<li><span class="ic-block">{spot(i)}</span><span><b>{e(h)}</b>{e(t)}</span></li>'
                         for i, h, t in steps)
     fit_yes = ["US product businesses with roughly 5 to 50 staff",
@@ -208,11 +216,11 @@ def page_home():
     body = f"""
 <section class="hero home"><div class="wrap hero-grid">
   <div class="hero-copy">
+    <p class="eyebrow">For US product businesses with 5 to 50 staff</p>
     <h1 class="display">{hl("Shopify and Odoo consulting for retailers and wholesalers")}</h1>
-    <p class="lead">We decide which systems you need, move your store, set up the back office and connect the two, so
-    orders, stock and the books agree. Every project has a written scope and a block of prepaid hours,
-    recommended after a free call.</p>
-    <div class="cta-line">{cta}</div>
+    <p class="lead">Shopify stays your storefront and Odoo runs the back office. I set up both and the link between
+    them, so an order taken online or at the counter reaches stock and the books without anyone typing it twice.</p>
+    <div class="cta-line">{cta}{cta_note(about=True)}</div>
   </div>
   <div class="hero-art deco-host">{deco_pair("home")}{stack("shop-order", "delivery-c", "hero-stack", eager=True)}</div>
 </div></section>
@@ -226,21 +234,21 @@ def page_home():
 </div></section>
 
 <section class="sec tint" aria-labelledby="prob-h"><div class="wrap">
-  {sec_head("Four problems we're asked to fix", "Each one maps to a package with a typical timeline. "
-            "We estimate the hours in writing after a free call.", "prob-h")}
+  {sec_head("Four common problems, and the package for each", "Each one maps to a package with a typical timeline. "
+            "I estimate the hours in writing after a free call.", "prob-h")}
   <div class="probs">{probs}</div>
   <p class="after-grid">After go-live, a <a href="{svc_href('support')}">{e(C.SUPPORT['name'])}</a> gives you prepaid hours
   for questions and small changes.</p>
 </div></section>
 
 <section class="sec" aria-labelledby="ind-h"><div class="wrap">
-  {sec_head("The problems we fix, by industry", "What costs each kind of product business the most, and how Shopify "
+  {sec_head("The problems I fix, by industry", "What costs each kind of product business the most, and how Shopify "
             "and Odoo are set up to stop it.", "ind-h")}
   <div class="inds">{inds}</div>
 </div></section>
 
 <section class="sec tint" aria-labelledby="rec-h"><div class="wrap">
-  {sec_head("The same work in Shopify and in Odoo", "Real screens from our own demo store and Odoo database, with "
+  {sec_head("The same work in Shopify and in Odoo", "Real screens from my own demo store and Odoo database, with "
             "sample data. Each clip starts on the task and stops when it is done.", "rec-h")}
   <div class="clips2">{''.join(clip(k) for k in pair)}</div>
   <p class="after-grid">{more_link("/videos", "See all recordings")}</p>
@@ -253,22 +261,21 @@ def page_home():
     <ol class="steps-v">{step_html}</ol>
     <p>{more_link("/how-it-works", "See every step and document")}</p>
   </div>
-  <div class="split-art">{M.sample_roadmap()}</div>
+  <div class="split-art">{M.sample_roadmap()}<p>{more_link("/sample-roadmap", "Read a sample Roadmap")}</p></div>
 </div></section>
 
 <section class="sec tint" aria-labelledby="price-h"><div class="wrap split">
   <div>
     {sec_head("How you get a price", "Prepaid hours, recommended in writing after a free call. Book a call for pricing.",
               "price-h")}
-    <p>We estimate the hours after the scoping call, once we know your products, locations, history and apps, because two stores on the same plan can differ
-    several times over in the work they need.</p>
-    <p>You buy a block of hours, and bigger blocks cost less per hour. You see hours used and left every week, and extra
-    hours only come with a change order you sign. Shopify, Odoo and app vendors bill you directly.</p>
-    <p>{more_link("/pricing", "How pricing works")}</p>
+    {blocks_table()}
+    <p>I recommend a block after the call, once I know your products, locations, history and apps. Extra hours only
+    come with a change order you sign, and Shopify, Odoo and app vendors bill you directly.</p>
+    <p>{more_link("/pricing", "How the hour blocks work")}</p>
   </div>
   <div class="fit">
-    <h3>Who we work with</h3>{ticks([e(x) for x in fit_yes], "yes")}
-    <h3>What we don't take on</h3>{ticks([e(x) for x in fit_no], "no")}
+    <h3>Who I work with</h3>{ticks([e(x) for x in fit_yes], "yes")}
+    <h3>What I don't take on</h3>{ticks([e(x) for x in fit_no], "no")}
   </div>
 </div></section>
 
@@ -321,7 +328,7 @@ def page_services():
   </div>
 </article>""")
     body = hero("Ecommerce and ERP services on prepaid hours",
-                "Five services, each with a written scope. After a scoping call or a Systems Roadmap we estimate "
+                "Five services, each with a written scope. After a scoping call or a Systems Roadmap I estimate "
                 "the hours and recommend a block, written into your statement of work before anything starts.",
                 eyebrow="Services", cta=primary_cta("hero")) + f"""
 <section class="sec"><div class="wrap">{''.join(rows)}</div></section>
@@ -333,7 +340,7 @@ def page_services():
 <section class="sec"><div class="wrap split">
   <div><h2>What you pay Shopify, Odoo and app vendors</h2>
     <p>Your Shopify plan, POS Pro, theme and apps, your Odoo subscription and any Odoo.sh hosting, connector
-    licenses, card processing and hardware are billed to you directly by each vendor. None of it is part of our
+    licenses, card processing and hardware are billed to you directly by each vendor. None of it is part of my
     fee, and each item is listed in your proposal.</p>
     <p class="small">{e(C.REFERRAL_DISCLOSURE.format(name=NAME))}</p>
     <p class="small">{e(C.SALES_TAX_LINE)}</p></div>
@@ -374,7 +381,7 @@ def erp_check():
 </div>
 <noscript><p>The check needs JavaScript. Without it: 0 to 2 yes answers means not yet, 3 to 5 means a roadmap is
 worth it, and 6 to 8 means you are ready for an ERP.</p></noscript>
-<p class="small">Your answers stay in your browser. Our visit counter notes only which of the three results came up.
+<p class="small">Your answers stay in your browser. My visit counter notes only which of the three results came up.
 0 to 2 yes answers: not yet. 3 to 5: worth a roadmap. 6 to 8: ready.</p>"""
 
 
@@ -401,7 +408,7 @@ def manual_cost():
 </div>
 <noscript><p>Without JavaScript: orders a week times minutes per order, divided by 60, plus other hours a week, times
 50 weeks; add counts a month times hours each, times 12. Multiply the hours by your hourly cost.</p></noscript>
-<p class="small">The figures are yours and stay in your browser. Our visit counter notes only that the calculator was
+<p class="small">The figures are yours and stay in your browser. My visit counter notes only that the calculator was
 used.</p>"""
 
 
@@ -494,7 +501,7 @@ def sync_model():
   drift. Switching it back on works through the queue.</li>
 </ul>
 <p class="small">A simplified model with one product and sample numbers. Real connectors differ in what they sync
-and how often; we set and test those rules for your plan.</p>"""
+and how often; I set and test those rules for your plan.</p>"""
 
 
 def svc_feature(slug):
@@ -508,12 +515,12 @@ def svc_feature(slug):
 </div></section>
 <section class="sec" aria-labelledby="doc-h"><div class="wrap split">
   <div>{sec_head("What the roadmap looks like", "Eight to fifteen pages, written for the people who run the business. "
-                  "It is yours to keep whether or not we do the build.", "doc-h")}
+                  "It is yours to keep whether or not I do the build.", "doc-h")}
   {ticks(["How orders, stock, purchasing and money move today, with the weak spots marked",
           "Which systems, plan and connector fit, checked in a trial database",
           "What data moves, what stays behind, and the risks",
           "An hour estimate and timeline for the next phase"])}</div>
-  <div class="split-art">{M.sample_roadmap()}</div>
+  <div class="split-art">{M.sample_roadmap()}<p>{more_link("/sample-roadmap", "Read a sample Roadmap")}</p></div>
 </div></section>"""
     if slug == "store-move":
         shop = [k for k in C.CLIPS if C.CLIPS[k][0] == "shopify"]
@@ -525,7 +532,7 @@ def svc_feature(slug):
   {plan_picker()}
 </div></section>{f'''
 <section class="sec" aria-labelledby="shrec-h"><div class="wrap">
-  {sec_head("Everyday Shopify tasks, on real screens", "Admin screens from our own Shopify demo store, with sample "
+  {sec_head("Everyday Shopify tasks, on real screens", "Admin screens from my own Shopify demo store, with sample "
             "data, shown one step at a time. The pointer is drawn in to mark each click.", "shrec-h")}{clips}
   <p class="after-grid">For selling in person, Shopify shows its point of sale app on
   <a href="https://www.shopify.com/pos" rel="noopener">its own POS page</a>.</p>
@@ -541,7 +548,7 @@ def svc_feature(slug):
         keys = ["sale", "purchase", "pos", "invoice", "count", "reports"]
         return f"""
 <section class="sec tint" id="recordings" aria-labelledby="rec-h"><div class="wrap">
-  {sec_head("What your team will do in Odoo each day", "Recorded in our own Odoo 20 database with sample data. Each "
+  {sec_head("What your team will do in Odoo each day", "Recorded in my own Odoo 20 database with sample data. Each "
             "recording starts on the task and stops when it is done.", "rec-h")}
   <div class="clips2">{''.join(clip(k) for k in keys)}</div>
 </div></section>"""
@@ -578,11 +585,12 @@ def page_service(p):
     body = hero(x["h1"], e(p["summary"]), trail=trail, eyebrow=e(p["kind"]),
                 extra=facts([("Fee", "Prepaid hours, recommended after a call"),
                              ("Typical timeline", e(p["timeline"]))], "hero-facts"),
-                cta=primary_cta("service") + more_link(ask_href(slug), "Or ask in writing"),
+                cta=primary_cta("service") + more_link(ask_href(slug), "Or ask in writing") + cta_note(),
                 art=svc_stack(slug, eager=True), cls=SVC_COLOR[slug]) + f"""
 <section class="sec" aria-labelledby="fit-h"><div class="wrap split">
   <div><h2 id="fit-h">A good fit when</h2>{ticks([e(i) for i in x['for']])}</div>
-  <div><h2>What you have at the end</h2><ol class="nums">{''.join(f'<li>{e(i)}</li>' for i in x['after'])}</ol></div>
+  <div><h2>What you have at the end</h2><ol class="nums">{''.join(f'<li>{e(i)}</li>' for i in x['after'])}</ol>
+  {f'<p>{more_link("/sample-roadmap", "Read a sample Roadmap")}</p>' if slug == "systems-roadmap" else ''}</div>
 </div></section>
 {svc_feature(slug)}
 <section class="sec{' tint' if slug in ('store-move', 'systems-roadmap') else ''}" aria-labelledby="inc-h"><div class="wrap split">
@@ -611,12 +619,12 @@ def page_support():
              "Questions, small changes, report tweaks, adding users, connector troubleshooting and short training. "
              "Anything over 4 hours is quoted separately first."),
             ("Is there emergency or after-hours support?",
-             f"No. We reply {C.PROMISES['support_reply']}, {C.PROMISES['business_days']}, {C.TIMEZONE_LABEL} time."),
+             f"No. I reply {C.PROMISES['support_reply']}, {C.PROMISES['business_days']}, {C.TIMEZONE_LABEL} time."),
             ("Can we buy hours if you didn't set up our systems?",
-             "Yes, after a short review of your setup so we know what we are supporting. The review is quoted first.")]
+             "Yes, after a short review of your setup so I know what I am supporting. The review is quoted first.")]
     others = "".join(svc_mini(o) for o in ORDER)
     body = hero("Prepaid hours for the questions and small changes after go-live",
-                f"{e(s['summary'])} We reply {e(C.PROMISES['support_reply'])}, {e(C.PROMISES['business_days'])}, "
+                f"{e(s['summary'])} I reply {e(C.PROMISES['support_reply'])}, {e(C.PROMISES['business_days'])}, "
                 f"{e(C.TIMEZONE_LABEL)} time.", trail=trail, eyebrow="Prepaid hours",
                 extra=f'<div class="opt-cards">{opts}</div>', cta=primary_cta("service"), art=svc_stack("support", eager=True),
                 cls="c-yellow") + f"""
@@ -688,7 +696,7 @@ def page_industry(x):
                 art=hero_art(x["slug"]), cls=x["color"]) + f"""
 <section class="sec" aria-labelledby="pr-h"><div class="wrap">
   {sec_head(f"What costs {x['short'].lower()} businesses the most", "The problems owners in this trade raise most "
-            "often, what each one costs, and how it gets fixed. Most recordings come from our own demo database, "
+            "often, what each one costs, and how it gets fixed. Most recordings come from my own demo database, "
             "a furniture store with sample data, so the steps match your trade even where the products don't.", "pr-h")}
   <div class="pr-rows">{''.join(rows)}</div>
 </div></section>
@@ -714,7 +722,7 @@ def page_industry(x):
 
 STEPS = [
     ("calendar-check", "Scoping call", C.PROMISES["call_length"] + " call",
-     f"We go through what you sell, your channels, your current systems and your timeline. You get a "
+     f"I go through what you sell, your channels, your current systems and your timeline. You get a "
      f"proposal or a Roadmap quote {C.PROMISES['proposal_after_call']}."),
     ("map", "Systems Roadmap", "2–3 weeks",
      "Up to three working sessions, then a written plan: what fits standard Shopify and Odoo, which "
@@ -723,7 +731,7 @@ STEPS = [
      "You sign a services agreement once, then a statement of work for each project with scope, "
      "exclusions, milestones and the hours it should take. Work starts when the first payment for your block clears."),
     ("key-round", "Access, the safe way", "week 1",
-     "We ask for named staff or collaborator accounts with only the permissions the work needs, with "
+     "I ask for named staff or collaborator accounts with only the permissions the work needs, with "
      "two-factor sign-in. Passwords are never shared, and never sent by email or chat."),
     ("server", "Build in staging", "most of the project",
      "Configuration and data loads happen in a staging copy or trial database first, with two trial "
@@ -738,7 +746,7 @@ STEPS = [
      "Fixes for anything that doesn't work as agreed, at no extra cost, for the period in your "
      "package. A support block covers changes after that."),
     ("shield-check", "Handover and access removed", "project close",
-     "You get the as-built record, guides and an access register. We remove our access and confirm it "
+     "You get the as-built record, guides and an access register. I remove my access and confirm it "
      "in writing."),
 ]
 
@@ -755,12 +763,13 @@ def page_how():
                       f'<p>{e(sub)}</p></div><ol class="timeline" start="{a + 1}">{items}</ol></div>')
     body = hero("How a Shopify or Odoo project runs, from first call to handover",
                 "The same steps for every project, whatever its size. Each one ends with something written that "
-                "you can check before the next begins.", eyebrow="How we work", cta=primary_cta("how"),
+                "you can check before the next begins.", eyebrow="How I work", cta=primary_cta("how"),
                 art=hero_art("how-it-works")) + f"""
 <section class="sec"><div class="wrap">{''.join(groups)}</div></section>
 <section class="sec tint" aria-labelledby="docs-h"><div class="wrap">
   {sec_head("What each stage produces", "Samples of the documents you get. Every project's are written for it.",
             "docs-h")}
+  <p class="after-grid">{more_link("/sample-roadmap", "Read a full sample Roadmap")}</p>
   <div class="paper-grid">
     <div>{M.sample_roadmap()}</div><div>{M.sample_fieldmap()}</div>
     <div>{M.sample_testlog()}</div><div>{M.sample_handover()}</div>
@@ -768,14 +777,14 @@ def page_how():
 </div></section>
 <section class="sec"><div class="wrap split">
   <div><h2>Changes to scope</h2>
-  <p>If you need something that isn't in your statement of work, we stop that part, send a written
+  <p>If you need something that isn't in your statement of work, I stop that part, send a written
   change order with the price and the effect on dates, and start it once you sign.</p></div>
   <div><h2>Your data and accounts</h2>
-  <p>Your Shopify store, Odoo database and app accounts stay in your name and on your billing. We work
+  <p>Your Shopify store, Odoo database and app accounts stay in your name and on your billing. I work
   read-only until the statement of work calls for changes. Tax and accounting settings follow written
   instructions from your accountant.</p></div>
 </div></section>"""
-    return {"path": "/how-it-works", "file": "how-it-works.html", "h": "How we work",
+    return {"path": "/how-it-works", "file": "how-it-works.html", "h": "How I work",
             "title": f"How a Shopify or Odoo project works | {NAME}",
             "desc": ("The steps of every project: a scoping call, a Systems Roadmap, a signed scope, a "
                      "staging build, testing with your team, go-live, support and access removed."),
@@ -783,25 +792,26 @@ def page_how():
 
 
 PRICING_FAQS = [
-    ("Why aren't prices listed on the site?",
+    ("Why is there no price per project?",
      "Two businesses on the same Shopify plan can need very different work. One has 40 products and clean data, "
-     "another has 4,000 variants and stock in three spreadsheets. A range wide enough to cover both doesn't help you "
-     "budget. After a free 30-minute call we estimate the hours and recommend a block of prepaid hours, in writing, within 3 business days."),
+     "another has 4,000 variants and stock in three spreadsheets. The block sizes and planning ranges are on this "
+     "page. After a free 30-minute call I estimate your hours and recommend a block, in writing, within 3 business days."),
     ("What makes a project cost more or less?",
      "Product and variant count, how much order and customer history comes over, how many shops and warehouses there "
      "are, how many staff need accounts, whether point of sale is in scope, which connector fits, and how clean "
      "today's data is."),
     ("Is there a smaller way to start?",
-     "Yes. If you aren't sure what you need, a Systems Roadmap is a short paid first step: a written plan and a fixed "
-     "quote for the next phase. The plan is yours to keep, whether or not we do the work."),
+     "Yes. If you aren't sure what you need, a Systems Roadmap is a short paid first step: a written plan and an "
+     "hour estimate for the next phase. Its hours are agreed before it starts, and the plan is yours to keep, whether "
+     "or not I do the work."),
     ("Can we pay in parts?",
      "Yes, on the bigger blocks. Smaller blocks are paid up front, and larger ones are split into payments as the "
      "hours are used. Your proposal shows the schedule."),
     ("What if the scope changes mid-project?",
-     "We pause that part and send a written change order with the cost and the effect on dates. Nothing extra "
+     "I pause that part and send a written change order with the cost and the effect on dates. Nothing extra "
      "starts until you sign it."),
     ("Is the first call free?",
-     "Yes. The scoping call is 30 minutes at no charge. You leave with a straight answer on whether we can help."),
+     "Yes. The scoping call is 30 minutes at no charge. You leave with a straight answer on whether I can help."),
 ]
 
 
@@ -817,7 +827,8 @@ def page_pricing():
   <span class="ic-block">{spot(SVC_SPOT[s])}</span>
   <h3><a href="{svc_href(s)}">{e(PKG[s]['name'])}</a></h3>
   <p>{e(SVC_EXTRA[s]['for'][0])}.</p>
-  {facts([("You end with", e(SVC_EXTRA[s]['after'][0])), ("Typical timeline", e(PKG[s]['timeline'])), ("Payment", e(PKG[s]['payment'].split('. ')[0].rstrip('.'))),
+  {facts([("You end with", e(SVC_EXTRA[s]['after'][0])), ("Typical timeline", e(PKG[s]['timeline'])),
+          ("Planning range", e(PKG[s]['hours'])), ("Payment", e(PKG[s]['payment'].split('. ')[0].rstrip('.'))),
           ("What moves the hours", e(drivers[s]))], "stack")}
   <p class="pr-links">{more_link(svc_href(s), "What's included")}<a class="quiet" href="{ask_href(s)}">Ask about this package</a></p>
 </div>""" for s in ORDER)
@@ -826,33 +837,42 @@ def page_pricing():
                  if cg and (cg["status"] == "approved" or not RELEASE) else "")
     sup = C.SUPPORT
     sup_opts = "".join(f'<div class="opt-card"><b>{e(h)}</b><em>{e(v)}</em></div>' for h, k, v in sup["options"])
-    steps = [f"A free {C.PROMISES['call_length']} call. We ask what you sell, where you sell it, which systems you run "
+    steps = [f"A free {C.PROMISES['call_length']} call. I ask what you sell, where you sell it, which systems you run "
              "and what isn't working.",
              f"A written proposal {C.PROMISES['proposal_after_call']}: scope, exclusions, milestones, timeline, "
-             "an hour estimate and the block we recommend.",
-             "You sign, pay for your block or its first part, and we start. Every week you see hours used and left.",
+             "an hour estimate and the block I recommend.",
+             "You sign, pay for your block or its first part, and I start. Every week you see hours used and left.",
              "If you ask for more mid-project, you get a change order with the extra hours to sign first."]
-    body = hero("Packages and how we price them",
-                "Every project runs on a block of prepaid hours, written into a statement of work. We recommend the "
-                "block after a free 30-minute call, once we know what you sell and how your systems are set up. Below "
-                "is what each package covers and what moves the hours.", eyebrow="Pricing", cta=primary_cta("pricing"), art=hero_art("pricing")) + f"""
-<section class="sec"><div class="wrap">
+    body = hero("Packages and how I price them",
+                "Every project runs on a block of prepaid hours, written into a statement of work. I recommend the "
+                "block after a free 30-minute call, once I know what you sell and how your systems are set up. Below "
+                "are the block sizes, what each package covers and the hours it usually plans for.", eyebrow="Pricing",
+                cta=primary_cta("pricing") + cta_note(), art=hero_art("pricing")) + f"""
+<section class="sec" aria-labelledby="blocks-h"><div class="wrap split">
+  <div>{sec_head("How the hour blocks work", "Prepaid hours, recommended in writing after a free call. Book a call for pricing.", "blocks-h")}
+  {blocks_table()}</div>
+  <div class="prose-s">{ticks([e(t) for t in C.BLOCK_TERMS])}
+  <p>A Systems Roadmap's hours are agreed in writing before it starts, and the plan is yours to keep whoever does
+  the build. {more_link("/sample-roadmap", "Read a sample Roadmap")}</p></div>
+</div></section>
+<section class="sec tint"><div class="wrap">
   <h2 class="vh">Packages</h2>
   <div class="pr-cards">{cards}</div>
-  <p class="small">{e(C.LARGER_PROJECTS)}</p>
+  <p class="small">Planning ranges are estimates made before a call. Your proposal gives the hours for your
+  project. {e(C.LARGER_PROJECTS)}</p>
 </div></section>
-<section class="sec tint" aria-labelledby="quote-h"><div class="wrap split">
+<section class="sec" aria-labelledby="quote-h"><div class="wrap split">
   <div>{sec_head("How the quote works", "", "quote-h")}
   <ol class="nums">{''.join(f'<li>{e(x)}</li>' for x in steps)}</ol>
   <div class="cta-line">{primary_cta("pricing")}</div></div>
   <div><h2>{e(sup['name'])}</h2><p>{e(sup['summary'])}</p><div class="opt-cards">{sup_opts}</div>
   <p class="small">{e(sup['terms'])}</p></div>
 </div></section>
-<section class="sec"><div class="wrap split">
+<section class="sec tint"><div class="wrap split">
   <div><h2>Pricing questions</h2>{qa_list(PRICING_FAQS)}</div>
   <div><h2>Software you pay for separately</h2>
   <p>Your Shopify plan and apps, your Odoo subscription and any Odoo.sh hosting, connector licenses, card processing
-  and hardware are billed to you by each vendor at their published prices. None of it is part of our fee, and every
+  and hardware are billed to you by each vendor at their published prices. None of it is part of my fee, and every
   item is listed in your proposal.</p>
   {cost_link}
   <p>{more_link("/guides/odoo-standard-vs-custom-plan", "What Odoo's plans cost")}</p>
@@ -868,7 +888,10 @@ def page_pricing():
 
 
 def page_about():
-    bio = "".join(f"<p>{e(p)}</p>" for p in C.ABOUT_BIO)
+    bio = "".join(f"<p>{e(p)}</p>" for p in C.ABOUT_BIO + ([C.ABOUT_EXPERIENCE] if C.ABOUT_EXPERIENCE else []))
+    if not C.ABOUT_EXPERIENCE:
+        NOTES.append("ABOUT_EXPERIENCE blank: the About page has no work history yet (Vee's words needed)")
+    profiles = " · ".join(f'<a href="{e(u)}" rel="me noopener">{e(n)}</a>' for n, u in C.PROFILES)
     if not bio:
         NOTES.append("ABOUT_BIO blank: the About page shows only the business facts")
     photo = (f'<img class="portrait" src="/{e(C.PHOTO)}" alt="{e(C.FOUNDER)}" width="320" height="400">'
@@ -876,28 +899,28 @@ def page_about():
     holds = "".join(f"<p>{e(t)}</p>" for t in [
         "The scope, the hour estimate, the field maps, the test cases and the handover notes are all written down, and "
         "they're yours to keep and check against the work.",
-        "Shopify, Odoo and every app are opened in your name and billed to your card. We work from staff logins "
+        "Shopify, Odoo and every app are opened in your name and billed to your card. I work from staff logins "
         "and remove them at handover, confirmed in writing.",
         "Nothing touches your live store or database until your team has tried it in a copy against written "
         "test cases.",
-        "If we aren't the right fit, we say so on the first call and tell you what kind of help would suit you "
+        "If I'm not the right fit, I say so on the first call and tell you what kind of help would suit you "
         "better."])
-    body = hero(f"About {NAME}",
-                f"{e(NAME)} is an ecommerce and ERP consultancy based in {e(C.STATE)}. We plan, set up and connect "
-                f"Shopify and Odoo for product businesses across the US, remotely, during {e(C.TIMEZONE_LABEL)} "
-                f"business hours.", eyebrow="About", art=photo) + f"""
+    body = hero(f"About {C.FOUNDER} and {NAME}",
+                f"{e(NAME)} is an ecommerce and ERP consultancy run by {e(C.FOUNDER)} in {e(C.STATE)}. I plan, set up "
+                f"and connect Shopify and Odoo for product businesses across the US, remotely, during "
+                f"{e(C.TIMEZONE_LABEL)} business hours.", eyebrow="About", art=photo,
+                cta=primary_cta("about") + cta_note()) + f"""
 <section class="sec"><div class="wrap split">
   <div class="prose-s">{f'<h2>{e(C.FOUNDER)}</h2>{bio}' if bio else ''}
   <h2>How {e(NAME)} works</h2>
-  <p>{e(C.FOUNDER)} scopes every project, writes the statement of work and is your contact from the
-  first call to handover.</p>
-  <p>We sell services only. Software, apps and hosting are billed to you by each vendor, so your
+  <p>I sell services only. Software, apps and hosting are billed to you by each vendor, so your
   accounts stay yours.</p>
   {facts([("Based in", f"{e(C.STATE)}, working remotely across the US"),
           ("Hours", f"{e(C.PROMISES['business_days'])}, {e(C.TIMEZONE_LABEL)} time"),
           ("Replies", e(C.PROMISES['first_reply']).capitalize()),
-          ("Services", '<a href="/services">Five services, each with a written scope</a>')], "stack")}</div>
-  <div class="prose-s"><h2>What you can hold us to</h2>{holds}</div>
+          ("Services", '<a href="/services">Five services, each with a written scope</a>')]
+         + ([("Profiles", profiles)] if profiles else []), "stack")}</div>
+  <div class="prose-s"><h2>What you can hold me to</h2>{holds}</div>
 </div></section>"""
     return {"path": "/about", "file": "about.html", "h": "About",
             "title": f"About {NAME}",
@@ -920,10 +943,10 @@ def page_book():
     ask_sec = f"""
 <section class="sec tint" id="ask" aria-labelledby="ask-h"><div class="wrap split ask-split">
   <div><h2 id="ask-h">Send your question in writing</h2>
-  <p>Some problems are easier to type out at the end of the day than to explain on a call. Send it here and
-  {e(C.FOUNDER)} replies {e(C.PROMISES['first_reply'])}, {e(C.PROMISES['business_days'])}, with an answer or with
-  the questions a call would need to settle.</p>
-  <p class="small">What you send goes to our inbox and customer records and nowhere else. See the
+  <p>Some problems are easier to type out at the end of the day than to explain on a call. Send it here and I
+  reply {e(C.PROMISES['first_reply'])}, {e(C.PROMISES['business_days'])}, with an answer or with the questions a
+  call would need to settle.</p>
+  <p class="small">What you send goes to my inbox and customer records and nowhere else. See the
   <a href="/privacy#forms">privacy policy</a>.</p></div>
   {ask_form()}
 </div></section>""" if ASK_ON else ""
@@ -931,7 +954,8 @@ def page_book():
              "Rough counts: products, orders a month, locations", "Who keeps the books, and in what software"]
     body = hero("Book a scoping call about your store and back office",
                 f"A {e(C.PROMISES['call_length'])} video call, {e(C.PROMISES['business_days'])}, "
-                f"{e(C.TIMEZONE_LABEL)} time. There is no charge for the call.", eyebrow="Book a call",
+                f"{e(C.TIMEZONE_LABEL)} time, with {e(C.FOUNDER)}. There is no charge for the call, and you get a "
+                f"written proposal {e(C.PROMISES['proposal_after_call'])}.", eyebrow="Book a scoping call",
                 extra=f'<div class="cta-line">{cta}{more_link("#ask", "Or send your question in writing") if ASK_ON else ""}'
                       f'</div>{f"<p class=small>{sec}</p>" if sec else ""}',
                 art=hero_art("book")) + ask_sec + f"""
@@ -941,7 +965,7 @@ def page_book():
   <div><h2>What happens after</h2>
   <ol class="nums">
     <li>You get a proposal or a Roadmap quote {e(C.PROMISES['proposal_after_call'])}.</li>
-    <li>If we are not the right fit, we tell you on the call and, where we can, suggest who is.</li>
+    <li>If I am not the right fit, I tell you on the call and, where I can, suggest who is.</li>
     <li>Messages get a reply {e(C.PROMISES['first_reply'])}.</li>
   </ol>
   <p class="note-box">{icon('lock-keyhole')}<span>Please don't send passwords, API keys or customer data before or
@@ -954,7 +978,105 @@ def page_book():
             "body": body, "no_band": True}
 
 
+# ---------------------------------------------------------------------------
+# Sample Systems Roadmap (a made-up demo business, labeled as a sample everywhere)
+# ---------------------------------------------------------------------------
+
+def _rows(head, rows):
+    th = "".join(f'<th scope="col">{e(h)}</th>' for h in head)
+    body = "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in rows)
+    return f'<div class="tbl"><table class="gtable"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def page_sample_roadmap():
+    today = [
+        "Online orders come in through Shopify. Showroom sales go through Shopify POS on one register.",
+        "Trade customers (interior designers and two small hotels) order by email. Each order is typed into "
+        "QuickBooks Online by hand and invoiced on 30-day terms.",
+        "Stock lives in a spreadsheet that is updated on Fridays. Shopify's counts are corrected from it by hand.",
+        "The outside bookkeeper records each Shopify payout as one deposit, so fees and refunds are not split out.",
+        "Pieces made to order have a 6 to 8 week lead time, tracked in a separate sheet.",
+    ]
+    inventory = [
+        ("Shopify, Grow plan", "Online store, customers, online payments", "Stays"),
+        ("Shopify POS", "Showroom sales on one register", "Stays"),
+        ("QuickBooks Online", "Trade invoices, bills, payroll, the books",
+         "Odoo takes over invoices and bills; QuickBooks stays read-only for history"),
+        ("Stock spreadsheet", "On-hand counts, reorder notes", "Retired once Odoo holds stock"),
+        ("Lead-time sheet", "Made-to-order dates", "Retired; lead times move onto Odoo products"),
+        ("Email", "Trade orders", "Trade orders entered in Odoo with trade price lists"),
+    ]
+    fit = [
+        ("Trade price lists and 30-day terms", "Standard in Odoo", "Price lists and payment terms per customer"),
+        ("Made-to-order lead times", "Standard in Odoo", "Lead time on each product; order dates follow from it"),
+        ("Freight and duty on imported pieces", "Standard in Odoo", "Landed costs added to the receipt"),
+        ("One stock count for web, showroom and trade", "Standard, with a connector",
+         "Odoo holds the count; Shopify shows what's available to sell"),
+        ("Route planning for the delivery van", "Not standard", "Needs a separate tool; out of scope for this plan"),
+    ]
+    move = [
+        ("Products and variants", "Move", "After the duplicate SKUs are fixed (see risks)"),
+        ("Trade customers and their terms", "Move", "From QuickBooks, checked by the owner"),
+        ("Open invoices and bills", "Move", "As of the cutover date the bookkeeper sets"),
+        ("Opening balances", "Move", "From the trial balance the bookkeeper signs off"),
+        ("Closed QuickBooks history", "Leave", "QuickBooks stays open read-only for lookups"),
+        ("Past Shopify orders", "Leave", "They stay in Shopify and its reports"),
+    ]
+    phases = [
+        ("1. Back Office Launch", "Odoo Inventory, Sales, Purchase and Invoicing; trade price lists; stock counted "
+                                  "in and loaded; training", "60–80 hours", "8 weeks"),
+        ("2. Store to Back Office Sync", "Connector set up; orders, stock and payouts tested in a copy against "
+                                         "written cases; go-live", "20–28 hours", "4 weeks"),
+    ]
+    risks = [
+        "Some variants share a SKU between the spreadsheet and Shopify. Each needs its own SKU before anything moves.",
+        "The bookkeeper has to agree the cutover date and sign off the opening balances.",
+        "November and December are the showroom's busiest months, so go-live is planned for late January.",
+        "Who counts stock after go-live, and how often, is still open. The plan assumes one person and a monthly count.",
+    ]
+    body = hero("Sample Systems Roadmap for a furniture store with a showroom and trade accounts",
+                "A shortened sample, written for my own demo store. The business, its people and its numbers are made "
+                "up. A real Roadmap is written for your business and runs 8 to 15 pages.",
+                eyebrow="Sample document", cta=primary_cta("sample") + cta_note(),
+                art=M.sample_roadmap()) + f"""
+<section class="sec"><div class="wrap narrow">
+  <p class="note-box">{icon('file-check-2')}<span>Sample, not a client. The demo furniture store is made up. This page
+  shows the shape and depth of a Roadmap, not work done for anyone.</span></p>
+  <article class="prose">
+  <h2>The business in this sample</h2>
+  <p>A furniture maker and retailer with 6 staff and 8 products, most in several finishes and sizes. It sells online,
+  in one showroom and to a few trade accounts, and it wants one stock count and fewer hours of typing each week.</p>
+  <h2>1. How orders, stock and money move today</h2>
+  <ul>{''.join(f'<li>{e(t)}</li>' for t in today)}</ul>
+  <h2>2. Systems and data inventory</h2>
+  {_rows(["System", "Used for", "In the plan"], inventory)}
+  <h2>3. Fit against standard Shopify and Odoo</h2>
+  {_rows(["Need", "Fit", "How"], fit)}
+  <h2>4. Connector options and plan check</h2>
+  <p>Recommended: a connector app on the Shopify side. It reaches Odoo through Odoo's External API, which Odoo's
+  pricing page lists under the Custom plan, so the plan is Odoo Custom on Odoo Online. An Odoo-side module would mean
+  Odoo.sh hosting as well, which this business doesn't need. The connector is tested in a trial database before any
+  statement of work is signed.</p>
+  <p>Shopify stays on its current plan. One register doesn't need POS Pro.</p>
+  <h2>5. Data to move, and data to leave behind</h2>
+  {_rows(["Data", "Plan", "Note"], move)}
+  <h2>6. Risks and open questions</h2>
+  <ul>{''.join(f'<li>{e(t)}</li>' for t in risks)}</ul>
+  <h2>7. Phases, hour estimate and timeline</h2>
+  {_rows(["Phase", "What gets done", "Hour estimate", "Timeline"], phases)}
+  <p>Recommended block: 100 hours, which covers both phases with room for a few changes. Shopify, Odoo and the
+  connector vendor bill their software directly, and it is listed separately.</p>
+  </article>
+  <p>{more_link(svc_href("systems-roadmap"), "What a Systems Roadmap includes")}</p>
+</div></section>"""
+    return {"path": "/sample-roadmap", "file": "sample-roadmap.html", "h": "Sample Roadmap",
+            "title": f"Sample Systems Roadmap for a furniture store | {NAME}",
+            "desc": ("A shortened sample Systems Roadmap for a made-up furniture store. It covers today's systems, "
+                     "the connector and plan, data to move, risks and hours."),
+            "body": body}
+
+
 def core_pages():
     svc = [page_service(p) for p in C.PACKAGES] + [page_support()]
     return ([page_home(), page_services()] + svc + [page_industries()] +
-            [page_industry(x) for x in I.INDUSTRIES] + [page_how(), page_pricing(), page_about(), page_book()])
+            [page_industry(x) for x in I.INDUSTRIES] + [page_how(), page_sample_roadmap(), page_pricing(), page_about(), page_book()])

@@ -723,3 +723,8 @@ li[data-hide] { display: none; }
 /* Tap targets of at least 24px (WCAG 2.2, 2.5.8) */
 .pr-card h3 a, .g-toc a, .crumbs a { display: inline-block; padding: 3px 0; }
 .g-toc a { display: block; }
+.blocks-tbl { margin: 4px 0 20px; }
+.cta-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) { .btn-sm .hs { display: none; } }
+.blocks-tbl tbody th, .blocks-tbl td:nth-child(2) { white-space: nowrap; }
+.prose-s .ticks + p { margin-top: 20px; }

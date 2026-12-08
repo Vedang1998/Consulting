@@ -2,7 +2,7 @@
 
 Nov 13, 2026: Vee turned down people illustrations of every kind. These replace them: no people, no stock art, no AI.
 Each diagram sits on a dark dot-grid canvas inside the navy hero, with white cards, the custom spot icons (spot.py)
-and the brand colors. Numbers come from the sample data in our demo systems (the same records the page's real
+and the brand colors. Numbers come from the sample data in my demo systems (the same records the page's real
 screens and clips show) or from the page's copy, never from a client.
 
 Inline SVG, so text uses the site's fonts and stays sharp. CSP is style-src 'self': presentation attributes and the
@@ -478,7 +478,7 @@ GAP_STOPS = [("theme", "Product page"), ("cart", "Checkout"), ("sync", "Handoff"
              ("truck", "Pick and ship"), ("invoice", "Invoice and refunds"), ("books", "Books")]
 GAP_LABEL = ("Diagram of an order's path: product page, checkout, the handoff, stock, pick and ship, invoice and "
              "refunds, books. Storefront agencies cover the product page and checkout. ERP resellers cover stock "
-             "through the books. Orders, stock and refunds go missing in the handoff between them. We work across "
+             "through the books. Orders, stock and refunds go missing in the handoff between them. I work across "
              "every step, including the handoff.")
 
 
@@ -511,7 +511,7 @@ def gap_wide():
     b += T(xs[2], 82, "go missing here", 13, 600, coral, "b", "middle")
     b += (f'<path d="M{n(xs[0] - 44)} 220 V232 H{n(xs[6] + 44)} V220" fill="none" stroke="{blue}" stroke-width="2.5" '
           f'stroke-linejoin="round"/>')
-    tag = "Where we work: both sides and the link between them"
+    tag = "Where I work: both sides and the link between them"
     tw = len(tag) * 7.4 + 36
     b += R(w / 2 - tw / 2, 218, tw, 30, 15, blue) + T(w / 2, 238, tag, 13.5, 650, WHITE, "h", "middle")
     return (f'<svg class="art gap-wide" viewBox="0 40 {w} 220" role="img" aria-label="{esc(GAP_LABEL)}" focusable="false">'
@@ -541,7 +541,7 @@ def gap_tall():
     b += lines(196, ys[2] - 4, ["Orders, stock and", "refunds go missing"], 12.5, 1.3, weight=600, fill=coral)
     b += (f'<path d="M36 {ys[0] - 26} H26 V{ys[6] + 26} H36" fill="none" stroke="{blue}" stroke-width="2.5" '
           f'stroke-linejoin="round"/>')
-    tag = "Where we work: every step"
+    tag = "Where I work: every step"
     tw = len(tag) * 7.2 + 30
     b += R(16, 18, tw, 30, 15, blue) + T(16 + tw / 2, 38, tag, 13.5, 650, WHITE, "h", "middle")
     return (f'<svg class="art gap-tall" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(GAP_LABEL)}" focusable="false">'

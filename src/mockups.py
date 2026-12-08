@@ -1,6 +1,6 @@
 """Icons and sample documents for the Little Oak Consulting site.
 
-The sample documents are drawn in HTML by us with sample data and carry a visible "Sample" label.
+The sample documents are drawn in HTML by me with sample data and carry a visible "Sample" label.
 None is a client document. Real screens and recordings live in src/media and are listed in config.
 """
 
@@ -62,6 +62,6 @@ def sample_testlog():
 
 def sample_handover():
     rows = ["As-built configuration record", "Admin runbook", "User guides and recorded training",
-            "Access register", "Our access removed, confirmed in writing"]
+            "Access register", "My access removed, confirmed in writing"]
     body = "".join(f"<li>{icon('check')}<span>{x}</span></li>" for x in rows)
     return _paper("Handover pack", "Yours at project close", f'<ul class="hand">{body}</ul>')
