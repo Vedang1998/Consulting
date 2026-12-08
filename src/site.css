@@ -728,3 +728,8 @@ li[data-hide] { display: none; }
 @media (max-width: 560px) { .btn-sm .hs { display: none; } }
 .blocks-tbl tbody th, .blocks-tbl td:nth-child(2) { white-space: nowrap; }
 .prose-s .ticks + p { margin-top: 20px; }
+.illus { display: block; width: 100%; height: auto; max-width: 440px; margin: 28px auto 0; background: #fff; border-radius: 14px; }
+.illus-split { align-items: center; margin-bottom: 12px; }
+.illus-split .illus { margin-top: 0; max-width: 380px; }
+.illus-sm { max-width: 320px; margin: 24px 0; }
+@media (max-width: 760px) { .illus-split .illus { max-width: 300px; } }

@@ -10,7 +10,7 @@ import industries as I
 from kit import (C, M, NAME, NOTES, ORDER, PKG, SVC_COLOR, SVC_SPOT, clip, crumbs, e,  # noqa: F401
                  faq_schema, facts, icon, ind_tile, more_link, price, primary_cta, qa_list,
                  ask_form, ask_href, ASK_ON, RELEASE, deco_cluster, deco_pair, gap_art, hero_art, hl, sec_head, secondary_contacts, service_schema, spot, stack, svc_href, svc_name, svc_price,
-                 svc_stack, svc_time, ticks, cta_note)
+                 svc_stack, svc_time, ticks, cta_note, illus)
 import content as R
 
 GUIDE_BY = {g["slug"]: g for g in R.GUIDES}
@@ -226,9 +226,10 @@ def page_home():
 </div></section>
 
 <section class="sec" aria-labelledby="gap-h"><div class="wrap">
-  {sec_head("The work between the storefront and the warehouse", "Most product businesses hire two kinds of help. "
-            "Orders, stock and refunds go missing in the handoff between them.", "gap-h",
-            mark="the storefront and the warehouse")}
+  <div class="split illus-split"><div>{sec_head("The work between the storefront and the warehouse",
+            "Most product businesses hire two kinds of help. Orders, stock and refunds go missing in the handoff "
+            "between them.", "gap-h", mark="the storefront and the warehouse")}</div>
+  <div>{illus("order-stock-books")}</div></div>
   {gap_art()}
   <div class="gap">{gap_html}</div>
 </div></section>
@@ -571,6 +572,9 @@ def industries_for(slug):
     return [x for x in I.INDUSTRIES if slug in x["start"][:2]]
 
 
+SVC_ILLUS = {"store-move": "store-setup", "connection": "stock-sync", "odoo-launch": "books"}
+
+
 def page_service(p):
     slug = p["slug"]
     x = SVC_EXTRA[slug]
@@ -590,7 +594,8 @@ def page_service(p):
 <section class="sec" aria-labelledby="fit-h"><div class="wrap split">
   <div><h2 id="fit-h">A good fit when</h2>{ticks([e(i) for i in x['for']])}</div>
   <div><h2>What you have at the end</h2><ol class="nums">{''.join(f'<li>{e(i)}</li>' for i in x['after'])}</ol>
-  {f'<p>{more_link("/sample-roadmap", "Read a sample Roadmap")}</p>' if slug == "systems-roadmap" else ''}</div>
+  {f'<p>{more_link("/sample-roadmap", "Read a sample Roadmap")}</p>' if slug == "systems-roadmap" else ''}
+  {illus(SVC_ILLUS[slug]) if slug in SVC_ILLUS else ''}</div>
 </div></section>
 {svc_feature(slug)}
 <section class="sec{' tint' if slug in ('store-move', 'systems-roadmap') else ''}" aria-labelledby="inc-h"><div class="wrap split">
@@ -946,6 +951,7 @@ def page_book():
   <p>Some problems are easier to type out at the end of the day than to explain on a call. Send it here and I
   reply {e(C.PROMISES['first_reply'])}, {e(C.PROMISES['business_days'])}, with an answer or with the questions a
   call would need to settle.</p>
+  {illus("planning-call", "illus-sm")}
   <p class="small">What you send goes to my inbox and customer records and nowhere else. See the
   <a href="/privacy#forms">privacy policy</a>.</p></div>
   {ask_form()}

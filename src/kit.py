@@ -379,6 +379,22 @@ def deco_cluster():
     return f'<div class="hero-shapes" aria-hidden="true">{S.deco("ring", "h1s")}{S.deco("dots", "h2s")}{S.deco("squiggle", "h3s")}</div>'
 
 
+# Editorial illustrations (Vee, Dec 8, 2026; 03 section 10). Recraft drawings in src/media/illustrations,
+# trimmed from brand/illustrations/recraft-test-2026-12-08. They sit beside real screens and diagrams, never in
+# place of them, and are decorative (empty alt). No other people art: no Memphis scenes, library art or AI photos.
+ILLUS = {
+    "order-stock-books": (627, 532), "store-setup": (681, 470), "stock-sync": (566, 488),
+    "books": (578, 601), "planning-call": (731, 483),
+}
+
+
+def illus(name, cls=""):
+    w, h = ILLUS[name]
+    c = f"illus {cls}".strip()
+    return (f'<img class="{c}" src="/media/illustrations/{name}.webp" alt="" width="{w}" '
+            f'height="{h}" loading="lazy" decoding="async">')
+
+
 def sec_head(h2, lead="", hid=None, center=False, mark=""):
     h = hl(h2, [mark]) if mark else e(h2)
     return (f'<div class="sec-head{" center" if center else ""}"><h2{f" id={chr(34)}{hid}{chr(34)}" if hid else ""}>{h}</h2>'
