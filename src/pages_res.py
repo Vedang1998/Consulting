@@ -66,20 +66,20 @@ PROBLEM_GUIDES = {
 def page_resources():
     _, crs = crumbs([("Resources", "/resources")])
     live = guides_live()
-    groups = [("Problems owners bring us", [g for g in live if g["slug"] in PROBLEM_GUIDES]),
+    groups = [("Common problems", [g for g in live if g["slug"] in PROBLEM_GUIDES]),
               ("Choosing and planning", [g for g in live if g["slug"] not in PROBLEM_GUIDES])]
     cards = "".join(f'<div class="g-group" data-group><h3>{e(h)}</h3><ul class="gcards">'
                     f'{"".join(guide_card(g) for g in gs)}</ul></div>' for h, gs in groups if gs)
     n_faq = sum(len(x[5]) for x in R.FAQ_PAGES)
     n_clip = sum(1 for k in C.CLIPS if clip_info(k))
     doors = [("/videos", "videos", "Recordings", f"{n_clip} short recordings of real screens with sample data."),
-             ("/faq", "questions", "Questions", f"{n_faq} short answers on Shopify, Odoo and working with us."),
+             ("/faq", "questions", "Questions", f"{n_faq} short answers on Shopify, Odoo and working with me."),
              ("/glossary", "glossary", "Glossary", f"{len(R.GLOSSARY)} Shopify and Odoo terms in plain words.")]
     door_html = "".join(f'<a class="door" href="{h}"><span class="ic-block">{spot(ic)}</span><span><b>{e(t)}</b>'
                         f'<span>{e(x)}</span></span>{icon("arrow-right")}</a>' for h, ic, t, x in doors)
     body = hero("Guides and answers on Shopify, Odoo and running both",
                 "Long answers to the questions owners ask before they buy a plan, a connector or a setup. Vendor "
-                "prices and limits carry the date we checked them on the vendor's own page.", eyebrow="Resources") + f"""
+                "prices and limits carry the date I checked them on the vendor's own page.", eyebrow="Resources") + f"""
 <section class="sec" aria-labelledby="g-h"><div class="wrap">
   {sec_head("Guides", "", "g-h")}
   {chips("guides")}
@@ -104,7 +104,7 @@ def guide_side(g):
 <aside class="g-side">
   <div class="g-box"><p class="g-label">In this guide</p><ol class="g-toc">{toc}<li><a href="#questions">Questions</a></li>
   {'<li><a href="#sources">Sources</a></li>' if g["sources"] else ""}</ol></div>
-  <div class="g-box"><p class="g-label">Where we can help</p><div class="svc-minis">{svc}</div>
+  <div class="g-box"><p class="g-label">Where I can help</p><div class="svc-minis">{svc}</div>
   <div class="g-cta">{primary_cta("guide")}</div></div>
 </aside><!--/reuse-->"""
 
@@ -192,7 +192,7 @@ def page_videos():
     body = hero("Short clips of real Shopify and Odoo screens",
                 "Each clip starts on the task it names and stops when the task is done. The Odoo clips are screen "
                 "recordings. The Shopify clips are real admin screens shown one step at a time, with a drawn pointer "
-                "on each click. All are silent and made in our own demo systems with sample data, never a client's.",
+                "on each click. All are silent and made in my own demo systems with sample data, never a client's.",
                 eyebrow="Recordings") + "".join(secs)
     return {"path": "/videos", "file": "videos.html", "h": "Recordings",
             "title": f"Shopify and Odoo screen recordings | {NAME}",
@@ -211,7 +211,7 @@ def page_faq():
         allq += items
         groups.append(f'<section class="faq-group" id="{slug}" aria-labelledby="fg-{slug}">'
                       f'<h2 id="fg-{slug}">{e(h1)}</h2><p class="lead">{e(lead)}</p>{qa_list(items, more)}</section>')
-    body = hero("Short answers about Shopify, Odoo and working with us",
+    body = hero("Short answers about Shopify, Odoo and working with me",
                 "A few sentences each, with a link to the guide or service page that goes further.",
                 eyebrow="Questions", extra=f'<nav class="jump" aria-label="Jump to a group">{"".join(jump)}</nav>') + f"""
 <section class="sec"><div class="wrap narrow">{''.join(groups)}</div></section>"""
@@ -245,7 +245,7 @@ def page_glossary():
                   {"@type": "DefinedTerm", "name": t, "description": fill(x), "url": f"{SITE}{path}#{anchor(t)}"}
                   for t, x, _, _ in terms]}
     body = hero("Shopify and Odoo terms in plain words",
-                f"{len(terms)} terms that come up in our guides and on calls, each with a link to the page that uses it.",
+                f"{len(terms)} terms that come up in my guides and on calls, each with a link to the page that uses it.",
                 trail=trail, eyebrow="Glossary") + f"""
 <section class="sec"><div class="wrap narrow">
   <nav class="gl-jump" aria-label="Jump to a letter">{jump}</nav>

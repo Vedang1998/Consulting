@@ -109,8 +109,8 @@ def head_cta():
     """Small header button. Outlined, so the page keeps one primary button per screen."""
     if C.BOOKING_URL:
         return (f'<a class="btn-sm" href="{e(C.BOOKING_URL)}" data-track="booking" data-where="header" '
-                f'rel="noopener">Book a call</a>')
-    return '<a class="btn-sm" href="/book">Book a call</a>'
+                f'rel="noopener">Book a<span class="hs"> scoping</span> call</a>')
+    return '<a class="btn-sm" href="/book">Book a<span class="hs"> scoping</span> call</a>'
 
 
 def cta_bar(path):
@@ -152,7 +152,7 @@ def org_schema():
         "areaServed": {"@type": "Country", "name": "US"},
         "description": ("Ecommerce and ERP consulting for US product businesses: Shopify store moves, Odoo "
                         "back office setups, the connection between them, and support."),
-        "founder": {"@type": "Person", "name": C.FOUNDER},
+        "founder": {"@type": "Person", "name": C.FOUNDER, "jobTitle": "Founder", "url": SITE + "/about"},
         "logo": SITE + "/icon-512.png",
     }
     if C.EMAIL:
@@ -271,12 +271,12 @@ def layout(page, assets):
       <nav aria-label="Resources" class="foot-links"><b>Resources</b>
         <a href="/resources">Guides</a><a href="/videos">Recordings</a><a href="/faq">Questions</a><a href="/glossary">Glossary</a></nav>
       <nav aria-label="Company" class="foot-links"><b>Company</b>
-        <a href="/how-it-works">How we work</a><a href="/pricing">Pricing</a><a href="/about">About</a>
-        <a href="/book">Book a call</a></nav>
+        <a href="/how-it-works">How I work</a><a href="/pricing">Pricing</a><a href="/about">About</a>
+        <a href="/book">Book a scoping call</a></nav>
     </div>
     <div class="foot-legal">
       <p>{e(C.REFERRAL_DISCLOSURE.format(name=NAME))}</p>
-      <p>Shopify is a trademark of Shopify Inc. Odoo is a trademark of Odoo S.A. We are not affiliated with or endorsed
+      <p>Shopify is a trademark of Shopify Inc. Odoo is a trademark of Odoo S.A. {e(NAME)} is not affiliated with or endorsed
       by either unless stated.</p>
       <p>&copy; {TODAY.year} {e(NAME)} · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
     </div>
@@ -442,7 +442,7 @@ def write_site_files(indexable):
 
 ## How we work
 - [How a project works]({SITE}/how-it-works)
-- Clients pay Shopify, Odoo and app vendors directly; our fees are for services only.
+- Clients pay Shopify, Odoo and app vendors directly; my fees are for services only.
 - {C.REFERRAL_DISCLOSURE.format(name=NAME)}
 
 ## Pages
@@ -545,6 +545,8 @@ def release_checks():
         ERRORS.append("no real contact path: set EMAIL and, ideally, BOOKING_URL (thread 10)")
     if not C.ABOUT_BIO:
         ERRORS.append("ABOUT_BIO is blank: Vee's own words are needed before launch")
+    if not C.ABOUT_EXPERIENCE:
+        ERRORS.append("ABOUT_EXPERIENCE is blank: Vee's real work history is needed before launch")
     if "[" in C.LEGAL_LINE:
         ERRORS.append("LEGAL_LINE still has a placeholder")
 

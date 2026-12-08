@@ -47,7 +47,15 @@ PROFILES = [
 # About page. Vee writes or approves every line. Blank hides the section.
 # ---------------------------------------------------------------------------
 
-ABOUT_BIO = []  # CONFIRM: 2 to 4 paragraphs in Vee's words: real roles, real platform versions, real years. No part-time or "new business" framing.
+# Vee, Dec 8, 2026: name Vee on the site and write in the first person. Only facts already in 00 and 01 below.
+ABOUT_BIO = [
+    "I'm Vee, and I run Little Oak Consulting from New York. I set up Shopify and Odoo for product businesses, and "
+    "most of my time goes to the part between them: making sure an order taken online or at the counter reaches "
+    "stock, shipping and the books without anyone typing it in twice.",
+    "You work with me directly. I take the first call, write the scope, do the setup and testing, and hand it over "
+    "to your team with written notes.",
+]
+ABOUT_EXPERIENCE = ""  # CONFIRM: 1 or 2 sentences in Vee's words: real roles, Odoo versions and apps, Shopify setups, kinds of businesses. No employer names until the employment agreement is checked. No part-time or "new business" framing.
 ABOUT_CREDENTIALS = []  # CONFIRM: only certifications currently held, e.g. ("Odoo 20 Functional Certification", "2026")
 PHOTO = ""  # CONFIRM: path under src/ to a real photo of Vee, or blank. No AI people.
 
@@ -64,6 +72,22 @@ PROMISES = {
     "support_reply": "by the end of the next business day",  # 08 package 5
     "reply_short": "Next business day",  # hero fact; must match first_reply
 }
+
+# Prepaid hour blocks as the site may show them: sizes, how long hours last and how payment is split.
+# Never the dollar amounts or the rates (02, decided by Vee Nov 17, 2026; shown on the site from Dec 8, 2026).
+BLOCKS = [
+    ("10 hours", "90 days", "Paid up front"),
+    ("25 hours", "6 months", "Paid up front"),
+    ("50 hours", "9 months", "Half at signing, half after 25 hours"),
+    ("100 hours", "12 months", "40% at signing, then 30% twice as hours are used"),
+]
+BLOCK_TERMS = [
+    "Bigger blocks cost less per hour.",
+    "Time is recorded in 15-minute steps, and you see hours used and left every week.",
+    "Work pauses when a block runs out, until you top up. Unused hours expire when the block's period ends.",
+    "If you move up to a bigger block while yours is still valid, the hours you already bought are re-priced at the "
+    "bigger block's rate and the difference comes back to you as credit.",
+]
 
 # ---------------------------------------------------------------------------
 # Packages and prices. Source: 08-Service-Catalog-and-Delivery-Playbook,
@@ -94,10 +118,11 @@ PACKAGES = [
         "kind": "Paid discovery",
         "price": ("roadmap_min", "roadmap_max"),
         "timeline": "2–3 weeks",
+        "hours": "9–22 hours",  # 08 v4 usual hours [Est, 05]; planning range, never a promise
         "summary": (
             "A review of how orders, stock, purchasing and accounting move through "
             "your business today, ending in a written plan and an hour estimate for the next step. "
-            "You keep the plan whether or not you hire us for the work."
+            "You keep the plan whether or not you hire me for the work."
         ),
         "includes": [
             "Up to three working sessions of 60 to 90 minutes",
@@ -116,6 +141,7 @@ PACKAGES = [
         "kind": "Move your store to Shopify",
         "price": ("store_move_min", "store_move_max"),
         "timeline": "3–8 weeks",
+        "hours": "16–62 hours",  # 08 v4
         "summary": (
             "From WooCommerce, Wix, Square Online or BigCommerce, with test orders run before launch. "
             "The hours depend mostly on how many products and how much history you bring over."
@@ -141,6 +167,7 @@ PACKAGES = [
         "kind": "Odoo for 5 to 15 users",
         "price": ("odoo_launch_min", "odoo_launch_max"),
         "timeline": "6–12 weeks",
+        "hours": "50–124 hours",  # 08 v4
         "summary": (
             "Odoo set up for a business with 5 to 15 users: sales, inventory, purchasing, invoicing "
             "and accounting, with your data loaded and checked twice before go-live and four weeks "
@@ -167,6 +194,7 @@ PACKAGES = [
         "kind": "Connect Shopify and Odoo",
         "price": ("connection_min", "connection_max"),
         "timeline": "3–6 weeks",
+        "hours": "16–43 hours",  # 08 v4
         "summary": (
             "Orders, stock, products and fulfillments kept in sync between Shopify and Odoo, using a "
             "connector chosen for your plan and hosting. The connector license is extra and you buy it "
@@ -181,7 +209,7 @@ PACKAGES = [
             "Go-live, two weeks of monitoring, and a one-page guide for your staff",
         ],
         "excludes": (
-            "Writing a custom connector, fixing bugs inside a vendor's connector (we report them to the "
+            "Writing a custom connector, fixing bugs inside a vendor's connector (I report them to the "
             "vendor), and Odoo plan upgrades."
         ),
         "payment": "Paid from a prepaid block of hours, recommended in your proposal.",
@@ -216,12 +244,12 @@ LARGER_PROJECTS = (
 
 REFERRAL_DISCLOSURE = (
     "{name} may earn a referral commission from Shopify, Odoo or an app vendor when you buy a plan "
-    "or app we recommend. It does not change the price you pay. Every proposal lists any commission "
+    "or app I recommend. It does not change the price you pay. Every proposal lists any commission "
     "that applies to it."
 )  # 07 Referral disclosure. CONFIRM per vendor that the price really does not change.
 
 SALES_TAX_LINE = (
-    "Our fees are for services only, and each service is listed on its own invoice line. We do not "
+    "My fees are for services only, and each service is listed on its own invoice line. I do not "
     "resell software. If your state taxes a service on your invoice, the tax is added at your "
     "location's rate."
 )  # 08, draft until thread 05 and the CPA confirm

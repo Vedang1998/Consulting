@@ -232,6 +232,13 @@ def primary_cta(where, label_="Book a scoping call"):
     return f'<a class="btn" href="/book" data-where="{where}">{e(label_)}</a>'
 
 
+def cta_note(about=False):
+    """The line under a primary button: what the call is, who takes it, and what follows."""
+    link = f' <a href="/about">About {e(C.FOUNDER)}</a>' if about else ""
+    return (f'<p class="small cta-note">Free {e(C.PROMISES["call_length"])} call with {e(C.FOUNDER)}. '
+            f'A written proposal {e(C.PROMISES["proposal_after_call"])}.{link}</p>')
+
+
 ASK_ON = bool(C.ASK_INBOX) or not RELEASE
 
 
@@ -281,15 +288,15 @@ def secondary_contacts():
 
 def book_block(heading=None):
     """The booking card at the foot of most pages. The heading changes with the page."""
-    h = heading or f"Talk it through on a {C.PROMISES['call_length']} call"
+    h = heading or f"A {C.PROMISES['call_length']} call with {C.FOUNDER}, at no charge"
     sec = secondary_contacts()
     return f"""
 <!--reuse--><section class="book" aria-labelledby="book-h"><div class="wrap"><div class="book-card">
   <div class="book-copy">
     <h2 id="book-h">{e(h)}</h2>
     <div>
-    <p>Tell us what you sell, where you sell it and what runs your stock and books today. The call costs nothing,
-    and if we aren't the right fit we'll say so. A written proposal follows {e(C.PROMISES['proposal_after_call'])}.</p>
+    <p>Tell me what you sell, where you sell it and what runs your stock and books today. The call costs nothing,
+    and if I'm not the right fit I'll say so. A written proposal follows {e(C.PROMISES['proposal_after_call'])}.</p>
     <div class="cta-line">{primary_cta("band")}{f'<p class="small">{sec}</p>' if sec else ''}</div>
     </div>
   </div>
@@ -341,8 +348,8 @@ def qa_list(faqs, more=None):
 
 # The yellow half highlight: one phrase per page heading, drawn in with the reveal (site.css .hl). Kept to the hero
 # heading and a few home section heads so it stays a signature, not decoration.
-HL = ["retailers and wholesalers", "on prepaid hours", "by industry", "how we price them", "from first call to handover",
-      "scoping call", "running both", "real Shopify and Odoo screens", "working with us", "plain words", "intact",
+HL = ["retailers and wholesalers", "on prepaid hours", "by industry", "how I price them", "from first call to handover",
+      "scoping call", "running both", "real Shopify and Odoo screens", "working with me", "plain words", "intact",
       "an hour estimate", "a team of 5 to 15", "stay in step", "after go-live", "apparel and footwear", "wholesalers and distributors",
       "food and beverage", "health and beauty", "furniture and home goods", "doesn't exist"]
 

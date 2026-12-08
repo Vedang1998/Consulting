@@ -1,6 +1,6 @@
 """Industry pages. One entry per industry: the problems that cost that kind of business the most, and the fix.
 
-Facts here are checked against a primary source or our own Odoo 20 sandbox before they ship (see `sources`).
+Facts here are checked against a primary source or my own Odoo 20 sandbox before they ship (see `sources`).
 Problems are written from what owners in each trade ask about most; no figures from vendor blogs.
 Media keys point at config.ODOO_CLIPS / ODOO_REEL (clip) or config.SCREENS (screen); a missing key is skipped.
 """
@@ -50,7 +50,7 @@ INDUSTRIES = [
              "part moves to Odoo."),
             ("We only sell online. Do we need Odoo?",
              "Probably not yet. One channel, one or two locations and no wholesale usually run fine on Shopify "
-             "with an inventory app. Our guide on when you don't need an ERP covers the signs that change it."),
+             "with an inventory app. My guide on when you don't need an ERP covers the signs that change it."),
             ("Where do wholesale orders go?",
              "Either into Shopify B2B, which every Shopify plan has had since April 2, 2026, or straight into "
              "Odoo as quotations. Both take stock from the same count."),
@@ -104,10 +104,10 @@ INDUSTRIES = [
              "the customer. The order and the purchase stay linked."),
             ("Can Shopify show a delivery estimate for each piece?",
              "Yes, as product information on the page. Whether it updates from Odoo on its own depends on the "
-             "connector, so we check that before you pick one."),
+             "connector, so I check that before you pick one."),
             ("Do you set up delivery routes and truck scheduling?",
-             "We set up delivery orders, dates and the carriers you use. Route planning for your own trucks needs "
-             "a separate tool, and we'll say so on the first call if you need one."),
+             "I set up delivery orders, dates and the carriers you use. Route planning for your own trucks needs "
+             "a separate tool, and I'll say so on the first call if you need one."),
         ],
         "guides": ["landed-cost-and-shopify-margins", "when-to-reorder-best-sellers", "odoo-standard-vs-custom-plan", "odoo-implementation-timeline"],
         "sources": [],
@@ -149,12 +149,12 @@ INDUSTRIES = [
                   "or use a co-packer, a Systems Roadmap comes first to plan that part."),
         "faqs": [
             ("Do you handle FDA or food safety compliance?",
-             "No. We set up the records that compliance work depends on: lots, dates and where each lot went. "
+             "No. I set up the records that compliance work depends on: lots, dates and where each lot went. "
              "The compliance program itself stays with you and your advisors."),
             ("Do you work with alcohol brands?",
-             "No. Alcohol has its own licensing and shipping rules, and it's outside the work we take on."),
+             "No. Alcohol has its own licensing and shipping rules, and it's outside the work I take on."),
             ("Can online customers see best-by dates?",
-             "Not by default. If it matters for what you sell, we can show it as product information, kept up to "
+             "Not by default. If it matters for what you sell, I can show it as product information, kept up to "
              "date when stock changes."),
         ],
         "guides": ["when-to-reorder-best-sellers", "odoo-vs-quickbooks-and-an-inventory-app", "when-you-dont-need-an-erp", "quickbooks-to-odoo-data"],
@@ -198,13 +198,13 @@ INDUSTRIES = [
                   "it up in Odoo."),
         "faqs": [
             ("Do you handle product registration or labeling rules?",
-             "No. We set up the records that work depends on, such as batches and expiry dates. Registration and "
+             "No. I set up the records that work depends on, such as batches and expiry dates. Registration and "
              "labeling stay with you and your advisors."),
             ("Can Odoo take orders from Amazon?",
-             "Yes, through a connector. Which one fits depends on your Odoo plan and hosting, and we compare them "
+             "Yes, through a connector. Which one fits depends on your Odoo plan and hosting, and I compare them "
              "in writing before you buy."),
             ("Do you set up subscriptions?",
-             "We connect Shopify subscription orders to Odoo like any other order. The subscription app itself "
+             "I connect Shopify subscription orders to Odoo like any other order. The subscription app itself "
              "stays in Shopify."),
         ],
         "guides": ["shopify-overselling", "retail-and-wholesale-one-stock-count", "shopify-connectors-odoo-online", "odoo-online-vs-odoo-sh"],
@@ -238,7 +238,7 @@ INDUSTRIES = [
              ("clip", "sale")),
             ("A large retailer asks for EDI",
              "A chain wants purchase orders and invoices by EDI, and the team has never set it up.",
-             "Odoo doesn't send US retail EDI on its own. When you need it, we scope a third-party EDI provider "
+             "Odoo doesn't send US retail EDI on its own. When you need it, I scope a third-party EDI provider "
              "in the Systems Roadmap and connect it to Odoo.",
              None),
         ],
@@ -250,11 +250,11 @@ INDUSTRIES = [
              "If they like to order online, Shopify B2B. If your team takes orders by phone or email, Odoo. Many "
              "wholesalers use both, from the same stock and the same price lists."),
             ("Can you move us off QuickBooks?",
-             "Yes. Odoo takes over invoicing and accounting, and we move customers, vendors, products and open "
-             "balances. Our guide on moving from QuickBooks lists what to gather first."),
+             "Yes. Odoo takes over invoicing and accounting, and I move customers, vendors, products and open "
+             "balances. My guide on moving from QuickBooks lists what to gather first."),
             ("Do you set up EDI?",
-             "We scope it and connect a third-party EDI provider to Odoo. The provider charges its own fees, and "
-             "we list them in the Roadmap before you commit."),
+             "I scope it and connect a third-party EDI provider to Odoo. The provider charges its own fees, and "
+             "I list them in the Roadmap before you commit."),
         ],
         "guides": ["wholesale-price-lists-shopify-or-odoo", "retail-and-wholesale-one-stock-count", "odoo-vs-quickbooks-and-an-inventory-app", "quickbooks-to-odoo-data", "odoo-standard-vs-custom-plan"],
         "sources": [
