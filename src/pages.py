@@ -229,7 +229,7 @@ def page_home():
   <div class="split illus-split"><div>{sec_head("The work between the storefront and the warehouse",
             "Most product businesses hire two kinds of help. Orders, stock and refunds go missing in the handoff "
             "between them.", "gap-h", mark="the storefront and the warehouse")}</div>
-  <div>{illus("order-stock-books")}</div></div>
+  <div>{illus("storefront-to-warehouse")}</div></div>
   {gap_art()}
   <div class="gap">{gap_html}</div>
 </div></section>
@@ -572,7 +572,8 @@ def industries_for(slug):
     return [x for x in I.INDUSTRIES if slug in x["start"][:2]]
 
 
-SVC_ILLUS = {"store-move": "store-setup", "connection": "stock-sync", "odoo-launch": "books"}
+SVC_ILLUS = {"systems-roadmap": "roadmap", "store-move": "store-move", "connection": "sync",
+             "odoo-launch": "wholesale-order"}
 
 
 def page_service(p):
@@ -636,7 +637,8 @@ def page_support():
 <section class="sec" aria-labelledby="hw-h"><div class="wrap split">
   <div><h2 id="hw-h">How the hours work</h2><p>{e(s['terms'])}</p>
   {ticks(["Questions about Shopify, Odoo or the connector between them", "Small changes, new reports and new users",
-          "Connector errors looked at and fixed", "Short training sessions for new staff, recorded"])}</div>
+          "Connector errors looked at and fixed", "Short training sessions for new staff, recorded"])}
+  {illus("support")}</div>
   <div><h2>Questions</h2>{qa_list(faqs)}</div>
 </div></section>
 <section class="sec tint"><div class="wrap"><h2>The projects before support</h2><div class="svc-minis four">{others}</div></div></section>"""

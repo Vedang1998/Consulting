@@ -109,8 +109,8 @@ def head_cta():
     """Small header button. Outlined, so the page keeps one primary button per screen."""
     if C.BOOKING_URL:
         return (f'<a class="btn-sm" href="{e(C.BOOKING_URL)}" data-track="booking" data-where="header" '
-                f'rel="noopener">Book a<span class="hs"> scoping</span> call</a>')
-    return '<a class="btn-sm" href="/book">Book a<span class="hs"> scoping</span> call</a>'
+                f'rel="noopener"><span>Book a<span class="hs"> scoping</span> call</span></a>')
+    return '<a class="btn-sm" href="/book"><span>Book a<span class="hs"> scoping</span> call</span></a>'
 
 
 def cta_bar(path):
