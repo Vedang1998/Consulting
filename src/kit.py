@@ -379,12 +379,14 @@ def deco_cluster():
     return f'<div class="hero-shapes" aria-hidden="true">{S.deco("ring", "h1s")}{S.deco("dots", "h2s")}{S.deco("squiggle", "h3s")}</div>'
 
 
-# Editorial illustrations (Vee, Dec 8, 2026; 03 section 10). Recraft drawings in src/media/illustrations,
-# trimmed from brand/illustrations/recraft-test-2026-12-08. They sit beside real screens and diagrams, never in
-# place of them, and are decorative (empty alt). No other people art: no Memphis scenes, library art or AI photos.
+# Editorial illustrations (03 section 10). Since Dec 9, 2026 (Vee) the Canva set in
+# brand/illustrations/canva-set-2026-12-09 replaces the Dec 8 Recraft set: whitened, trimmed, 960px webp.
+# They sit beside real screens and diagrams, never in place of them, and are decorative (empty alt).
+# Back office launch and The books wait on Vee's redos. No other people art.
 ILLUS = {
-    "order-stock-books": (627, 532), "store-setup": (681, 470), "stock-sync": (566, 488),
-    "books": (578, 601), "planning-call": (731, 483),
+    "storefront-to-warehouse": (960, 660), "store-move": (960, 607), "sync": (960, 614),
+    "point-of-sale": (960, 572), "planning-call": (960, 447), "support": (960, 499),
+    "roadmap": (960, 653), "wholesale-order": (960, 576),
 }
 
 

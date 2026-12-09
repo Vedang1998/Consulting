@@ -1,7 +1,7 @@
 """Hero art drawn for this site in SVG: one diagram per page, built from that page's own content.
 
-Nov 13, 2026: Vee turned down people illustrations; these diagrams replaced them. Dec 8, 2026: Vee approved one
-Recraft illustration set (kit.ILLUS, 03 section 10) to sit beside these diagrams. Still no stock art or AI photos.
+Nov 13, 2026: Vee turned down people illustrations; these diagrams replaced them. Dec 8-9, 2026: Vee approved one
+illustration set (now the Canva set, kit.ILLUS, 03 section 10) to sit beside these diagrams. No stock art or AI photos.
 Each diagram sits on a dark dot-grid canvas inside the navy hero, with white cards, the custom spot icons (spot.py)
 and the brand colors. Numbers come from the sample data in my demo systems (the same records the page's real
 screens and clips show) or from the page's copy, never from a client.
